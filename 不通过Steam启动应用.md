@@ -1,12 +1,12 @@
 VTube Studio is only available via Steam and all updates will distributed that way. However, once downloaded, **you can start VTube Studio without Steam**.
 
-**Note:** [Multiplayer (VNet)](https://github.com/DenchiSoft/VTubeStudio/wiki/Multiplayer) functionality will not be available when VTube Studio is started without Steam.
+**Note:** [Multiplayer (VNet)](https://github.com/Mouwoo/VTubeStudio/wiki/Multiplayer) functionality will not be available when VTube Studio is started without Steam.
 
 Use the `start_without_steam.bat` file next to the main VTube Studio `.exe`. 
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/start_without_steam.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/start_without_steam.png"/>
 </p>
 <br/>
 
@@ -20,7 +20,7 @@ If you have started VTube Studio once (with or without Steam), you can also star
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/start_new_vts_instance_button.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/start_new_vts_instance_button.png"/>
 </p>
 <br/>
 
@@ -31,17 +31,17 @@ When you start VTube Studio multiple times, the windows will have different titl
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vts_multi_window_title.png" width="730px"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vts_multi_window_title.png" width="730px"/>
 </p>
 <br/>
 
 You can now use multiple webcams or smartphones (on different ports) to control the different VTube Studio instances. You can also use one webcam or iPhone/Android device in multiple VTube Studio instances so they use the same tracking data. In that case, the face tracking is only executed once so there is no additional CPU overhead.
 
-To learn how to do that, please check out the page about [controlling multiple models with one webcam or smartphone](https://github.com/DenchiSoft/VTubeStudio/wiki/Controlling-multiple-models-with-one-Webcam-or-iPhone-Android-device).
+To learn how to do that, please check out the page about [controlling multiple models with one webcam or smartphone](https://github.com/Mouwoo/VTubeStudio/wiki/Controlling-multiple-models-with-one-Webcam-or-iPhone-Android-device).
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/multi_vts.gif" width="740px"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/multi_vts.gif" width="740px"/>
 </p>
 <br/>
 

@@ -1,7 +1,7 @@
 # How safe is VNet?
 
 
-> :warning: If you're a security researcher and have found any vulnerabilities, please contact me at **support at denchisoft dot com**
+> :warning: If you're a security researcher and have found any vulnerabilities, please contact me at **support at DenchiSoft dot com**
 
 
 > :warning: This article is available in Chinese as well: https://jiaoma.tw/2023/10/vnet-security/  ❤️ Thanks to **dd-han** for the translation!!
@@ -35,7 +35,7 @@ General information about what VNet is can be found on the page "[[Multiplayer]]
 
 **Super detailed version:**
 
-Link: ["VNet Sequence Diagram and Security Details"](https://denchisoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)
+Link: ["VNet Sequence Diagram and Security Details"](https://DenchiSoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)
 
 
 

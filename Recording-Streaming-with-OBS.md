@@ -11,7 +11,7 @@
 * It is fast (almost no CPU usage).
 * The video is high-quality and supports transparency (no green-screen needed).
 * It does not capture the VTube Studio UI.
-* It supports any number of VTube Studio windows at the same time (see [here](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-without-Steam) for info on how to start VTube Studio multiple times).
+* It supports any number of VTube Studio windows at the same time (see [here](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-without-Steam) for info on how to start VTube Studio multiple times).
 
 To be able to use this, you must first install the Spout2 plugin for OBS.
 
@@ -25,23 +25,23 @@ There are different versions for different OBS versions (like OBS v27, 28, 29, .
 
 Then, turn on Spout2 in VTube Studio.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/turn_on_spout2.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/turn_on_spout2.png]]
 
 Finally, create a Spout2 source in OBS like this.
 
 *Note:* Instead of "First available sender", you can also directly choose **"VTubeStudioSpout"**, here. If you have multiple VTube Studio windows active, they will show up as **"VTubeStudioSpout2"**, **"VTubeStudioSpout3"**, ...
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_spout2_settings.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_spout2_settings.png]]
 
 If you want to use transparency (YOU SHOULD), make sure you have selected the "Color Picker Background" in VTube Studio and "Transparent in capture" is on.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_2.png|width=526px]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_2.png|width=526px]]
 
 ## Recording with OBS using normal Game Capture (transparent background)
 
 On your PC in VTube Studio, choose the **Color Picker background**. On Windows, you can use the "Transparent in capture" option here, which will make the window background transparent when the window is recorded in OBS **so you don’t need to use greenscreen/chroma keying**.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_2.png|width=526px]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_2.png|width=526px]]
 
 **On macOS, this feature is not supported by OBS**, so choose any color you want here. You can remove that color from the video capture in OBS using a **"Chroma Key"** filter. Keep in mind that you can't use that color in your Live2D model, otherwise some parts of your model may be transparent as well.
 
@@ -49,8 +49,8 @@ Add a background in OBS, then add a capture for VTube Studio. To do that, select
 On macOS, this option is called **"Syphon Client"**, but does not work after macOS 10.14 Mojave (see https://github.com/zakk4223/SyphonInject), so you need to use a regular window capture and a chroma key filter.
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_4.png" width="394" /> 
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_5.png" width="394" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_4.png" width="394" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_5.png" width="394" /> 
 </p>
 
 Your capture is now active. On macOS, you need to add a filter to remove the green (or whatever color you selected) background using **Right Click your capture → Filters → Add Filter → Chroma Key**.
@@ -77,7 +77,7 @@ Unlike with the Virtual Webcam, which only supports one stream, if you have mult
 
 In OBS, the following settings are recommended:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_ndi.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_ndi.png]]
 
 ## Using the Virtual Webcam for streaming to OBS with invisible UI (transparent background)
 
@@ -85,7 +85,7 @@ This works similar to NDI. Just **activate the Virtual Webcam in the VTube Studi
 
 In OBS, you should now see a webcam called **"VTubeStudioCam"**. Add it to your scene with the following settings (except the resolution):
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/obs_virtual_webcam_settings.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/obs_virtual_webcam_settings.png]]
 
 ## Common issues with OBS
 
@@ -95,7 +95,7 @@ Make sure you have actually turned on the Virtual Webcam in VTube Studio. Go to 
 
 ### OBS cannot capture VTube Studio
 
-Try starting both OBS and VTS as admin. For more info on how to do that check out [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-as-Admin).
+Try starting both OBS and VTS as admin. For more info on how to do that check out [this page](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-as-Admin).
 
 Also, some apps like **"RTSS Rivatuner"** can prevent OBS from capturing certain apps like VTube Studio.
 
@@ -107,7 +107,7 @@ Also, if you are on a laptop (or multi-GPU-PC) and Game-Captures or Spout2-Captu
 
 How to do that is explained here in detail: https://obsproject.com/kb/gpu-selection-guide
 
-[[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/gpu_selection_obs.png]]](https://obsproject.com/kb/gpu-selection-guide)
+[[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/gpu_selection_obs.png]]](https://obsproject.com/kb/gpu-selection-guide)
 
 
 

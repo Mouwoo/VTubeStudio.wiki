@@ -6,11 +6,11 @@ To do that, you first have to start VTube Studio multiple times. You can do that
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/start_new_vts_instance_button.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/start_new_vts_instance_button.png"/>
 </p>
 <br/>
 
-Alternatively, use the `start_without_steam.bat` file next to the main VTube Studio `.exe` file, see ["Starting VTube Studio without Steam"](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-without-Steam). Now you have VTube Studio running multiple times.
+Alternatively, use the `start_without_steam.bat` file next to the main VTube Studio `.exe` file, see ["Starting VTube Studio without Steam"](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-without-Steam). Now you have VTube Studio running multiple times.
 
 ## Using one webcam to control multiple VTube Studio Instances
 
@@ -26,7 +26,7 @@ Let's assume you've started 5 VTS instances. When starting the network server tw
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/network_server_auto_ip.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/network_server_auto_ip.png"/>
 </p>
 <br/>
 
@@ -44,7 +44,7 @@ This also means that if you want to use **two smartphones** to control **two dif
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vtube_studio_multi_instance_1.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vtube_studio_multi_instance_1.png"/>
 </p>
 <br/>
 
@@ -62,6 +62,6 @@ Note that both instances **(A)** and **(B)** have the same port selected for the
 
 <br/>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vtube_studio_multi_instance_2.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vtube_studio_multi_instance_2.png"/>
 </p>
 <br/>

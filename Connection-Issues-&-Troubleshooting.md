@@ -26,7 +26,7 @@ If you have trouble connecting your smartphone to the PC app (smartphone app is 
   * If you run into specific issues, try to Google them first before asking on Discord.
 * Sometimes, VTube Studio reports the wrong server IP in the Steam version. Try opening a terminal on windows and type "ipconfig". If this shows IPs not listed in VTube Studio, try out all of them in the smartphone app.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/firewall_config.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/firewall_config.png]]
 
 ## Network Lag Troubleshooting (general)
 

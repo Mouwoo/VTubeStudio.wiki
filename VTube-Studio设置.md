@@ -9,9 +9,9 @@ Global (not related to a specific model) setting are saved in this file:<br/>
 ## General Settings (Misc.)
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/settings_main_1.jpg" width="290" /> 
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/settings_main_2.jpg" width="290" /> 
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/settings_mouse.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/settings_main_1.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/settings_main_2.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/settings_mouse.jpg" width="290" /> 
 </p>
 
 From here, you can purchase **VTube Studio PRO (iOS/Android only)**. On iOS, there is also a button to restore purchases on this screen.
@@ -25,7 +25,7 @@ Finally, there's the "Mouse Input Config". This allows you to use the mouse/fing
 ## General Settings (Voice-based Lipsync)
 
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mouth_vowel_example_video.gif|width=582px]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/mouth_vowel_example_video.gif|width=582px]]
 
 VTube Studio supports voice-based lipsync. This can replace or improve the camera mouth tracking using your voice recorded from your microphone.
 
@@ -34,9 +34,9 @@ This is now available on Windows, macOS, Android and iOS. For more info, see "[[
 ## Camera Settings (iPhone/Android)
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/ar_cam_config.jpg" width="290" /> 
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/sensitivity_settings.jpg" width="290" /> 
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/blink_fix.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/ar_cam_config.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/sensitivity_settings.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/blink_fix.jpg" width="290" /> 
 </p>
 
 This config tab will let you change settings related to rendering and the camera:
@@ -73,7 +73,7 @@ Starting with the Steam release of VTube Studio, you can use your webcam for fac
 
 **There is no way to reveal the webcam video in VTube Studio and VTube Studio has no code that would even enable it to do so.**
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/face_track_win.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/face_track_win.png]]
 
 Most settings here should be self-explanatory. Generally, a resolution of 1280x720 and FPS of at least 10 are recommended for decent tracking. This is especially true for eye- and blink-tracking.
 
@@ -87,7 +87,7 @@ For details on the different tracking quality levels, please refer to the inform
 
 Right after turning the camera on, the camera calibrates. You can also manually calibrate afterwards by using the button or a hotkey. This resets the face position to looking forward. **Calibration is important, so make sure to look straight at the camera with a neutral face when running it.**
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/face_track_win_2.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/face_track_win_2.png]]
 
 The webcam tracking settings can be used to customize the behavior of how face tracking values are calculated. Again, most are self-explanatory. Play around with different values until you find something that works for you. **"Link Eye Blinking"** and **"Webcam Parameter Calc. Mode"** will be explained in a bit more detail.
 

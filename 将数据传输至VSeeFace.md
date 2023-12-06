@@ -18,7 +18,7 @@ First, set up your 3D model like you normally would in VSeeFace. No special setu
 
 ### Setting up VTube Studio
 
-Next, [download](https://github.com/DenchiSoft/VTubeStudio/wiki/Introduction-&-Requirements) and start VTube Studio on your iPhone/iPad. For a list of supported iOS devices, check the page "[Introduction & Requirements](https://github.com/DenchiSoft/VTubeStudio/wiki/Introduction-&-Requirements)".
+Next, [download](https://github.com/Mouwoo/VTubeStudio/wiki/Introduction-&-Requirements) and start VTube Studio on your iPhone/iPad. For a list of supported iOS devices, check the page "[Introduction & Requirements](https://github.com/Mouwoo/VTubeStudio/wiki/Introduction-&-Requirements)".
 
 In VTube Studio, there are three icons in the main menu relevant for using the app with VSeeFace.
 
@@ -33,13 +33,13 @@ In VTube Studio, there are three icons in the main menu relevant for using the a
 * **[3]:** Settings/Config.
   * Only VSeeFace settings are relevant. They are on the first tab, all the way to the bottom.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vseeface_setup_1.png|alt="VSeeFace Setup Part 1"|width=1024px]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vseeface_setup_1.png|alt="VSeeFace Setup Part 1"|width=1024px]]
 
 To see the VSeeFace settings, open the settings from the main menu and scroll all the way to the bottom in the first config tab.
 
 You will see the following settings:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vseeface_setup_2.png|alt="VSeeFace Setup Part 2"|width=512px]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vseeface_setup_2.png|alt="VSeeFace Setup Part 2"|width=512px]]
 
 All you have to do here is turn on "Activate". VTube Studio is now ready to send blendshape data to VSeeFace. Once VSeeFace connects (and if you don't have the settings open), the screen will automatically dim to save energy. You can turn that off by deactivating "Streaming Mode" (scroll up a bit on the first settings tab, it's under "Stream to PC (WiFi)").
 
@@ -49,7 +49,7 @@ All you have to do here is turn on "Activate". VTube Studio is now ready to send
 
 Go back to VSeeFace running on your PC. Open the "Settings" and select "General Settings". Scroll down to this part:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vseeface_setup_3.png|alt="VSeeFace Setup Part 3"|width=1100px]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vseeface_setup_3.png|alt="VSeeFace Setup Part 3"|width=1100px]]
 
 Select "VTube Studio" in the tracking app dropdown menu and put in the IP/port you got from VTube Studio (that's your iPhone's IP). You should use the IPv4 here. The port is currently always **21412**.
 
@@ -69,7 +69,7 @@ If VSeeFace and VTube Studio can't establish a connection, that's usually relate
 * Your PC and iPhone/iPad are not on the same WiFi/local network. If your router has multiple WiFi networks, try all of them.
 * The network is not set to "Private" on your PC. Make sure it is.
 
-All those issues and more are explained in detail on the page about [connection issues in VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting). All of the issues listed on that page also apply to the VSeeFace connection.
+All those issues and more are explained in detail on the page about [connection issues in VTube Studio](https://github.com/Mouwoo/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting). All of the issues listed on that page also apply to the VSeeFace connection.
 
 You can find more info and VSeeFace-specific troubleshooting steps on the VSeeFace website, https://www.vseeface.icu/
 

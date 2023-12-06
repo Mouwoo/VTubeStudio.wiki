@@ -4,7 +4,7 @@ In short, iOS devices are generally better. They provide much smoother and more 
  
 Webcam tracking is really good as well but has some disadvantages. Mainly, it puts additional strain on your CPU that you wouldn’t have when the tracking is performed by a connected phone. Also, blink- and eye-tracking are not as accurate as they are on iOS. 
 
-For a list of supported parameters on each platform, check out [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings).
+For a list of supported parameters on each platform, check out [this page](https://github.com/Mouwoo/VTubeStudio/wiki/VTS-Model-Settings).
 
 To add to that, the tracking on iOS is less shaky and needs less smoothing. This results in your model reacting a bit faster and movement looking more natural in general.
 

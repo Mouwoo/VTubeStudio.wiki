@@ -1,17 +1,17 @@
 
 <br/>
 
-In addition to tracking using OpenSeeFace and the [NVIDIA RTX webcam tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker), VTube Studio now supports high-quality webcam tracking using the new **Google Mediapipe Webcam tracker**. The quality is roughly comparable to the NVIDIA tracker but no special hardware is required.
+In addition to tracking using OpenSeeFace and the [NVIDIA RTX webcam tracker](https://github.com/Mouwoo/VTubeStudio/wiki/NVIDIA-Webcam-Tracker), VTube Studio now supports high-quality webcam tracking using the new **Google Mediapipe Webcam tracker**. The quality is roughly comparable to the NVIDIA tracker but no special hardware is required.
 
 It is directly included in VTube Studio (Windows only for now), no DLC or download needed.
 
 <br/>
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mediapipe_A_small.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/mediapipe_A_small.png]]
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mediapipe_face_example_A.gif" width="800" /> 
+<img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/mediapipe_face_example_A.gif" width="800" /> 
 
 # How do I get the tracker?
 
@@ -25,7 +25,7 @@ Just select **"[Google] Mediapipe Tracker"** after clicking the **"Tracking Qual
 
 After starting the tracker for the first time, make sure to calibrate at least once while making a neutral face and looking straight at the screen. VTube Studio remembers the calibration data so you don't have to do that every time you start the tracker or restart VTube Studio.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/mediapipe_ui_explanation.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/mediapipe_ui_explanation.png]]
 
 # FAQ
 

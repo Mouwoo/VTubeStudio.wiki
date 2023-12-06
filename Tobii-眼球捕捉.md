@@ -6,7 +6,7 @@ Other Tobii trackers are **NOT OFFICIALLY SUPPORTED OR TESTED**.
 
 These are special trackers you can attach to the bottom of your screen. They don't do any facial feature tracking (like mouth, brows, etc.) but they can provide **very accurate tracking** of your **head-position/rotation** and **eye-gaze-position** on your screen. 
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/tobii_tracker_img.png|alt="Tobii Eye Tracker 5"]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tobii_tracker_img.png|alt="Tobii Eye Tracker 5"]]
 
 _**IMPORTANT:**_ If you use a **Tobii 4C Tracker**, you need to install the special beta driver version of **Tobii Experience** if you want to use head-tracking in addition to eye-tracking. For more info, check [this page](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core). This will also be described in more detail below.
 
@@ -14,7 +14,7 @@ _**IMPORTANT:**_ If you use a **Tobii 4C Tracker**, you need to install the spec
 
 You can set up Tobii eye- and head-tracking on the following screen, only shown on Windows:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/tobii_basic.png|alt="Tobii Eye Tracker Setup"]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tobii_basic.png|alt="Tobii Eye Tracker Setup"]]
 
 Make sure your Tobii eye-tracker is connected to your PC and works (outside of VTube Studio). To make sure that is the case, follow the setup guide provided by Tobii for the tracker, including **installing all required drivers/software** and properly **calibrating the Tobii tracker**.
 
@@ -58,7 +58,7 @@ That's possible, **but not recommended**. The Tobii tracker does not support thi
 Make sure you haven't accidentally set the tracker to only track one eye. You can do that in the **Tobii Experience** app.
 
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/tobii_experience_eyes_on.png|alt="Tobii Eye Tracker Settings: Only track one eye"]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tobii_experience_eyes_on.png|alt="Tobii Eye Tracker Settings: Only track one eye"]]
 
 
 

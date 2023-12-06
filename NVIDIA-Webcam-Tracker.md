@@ -5,15 +5,15 @@ In addition to tracking using OpenSeeFace, VTube Studio now supports high-qualit
 
 Download for free here: https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
 
-If you do not have an RTX GPU, you might want to check out the [Google Mediapipe Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) instead for comparable tracking quality.
+If you do not have an RTX GPU, you might want to check out the [Google Mediapipe Tracker](https://github.com/Mouwoo/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) instead for comparable tracking quality.
 
 <br/>
 
 
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/nvidia_broadcast_logo_full.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/nvidia_broadcast_logo_full.png]]
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/rtx_on_smol.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_on_smol.png]]
 
 (art by [@GiruteaCafe](https://twitter.com/GiruteaCafe))
 
@@ -23,7 +23,7 @@ This tracker is using GPU-accelerated NVIDIA machine learning technology, which 
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/nvidia_tracker_example.gif" width="800" /> 
+<img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/nvidia_tracker_example.gif" width="800" /> 
 
 # How do I get the tracker?
 
@@ -31,19 +31,19 @@ The tracker is only available for Windows and only works with NVIDIA RTX GPUs.
 
 To use it, please download the **free NVIDIA Broadcast Tracker DLC** from here: https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
 
-[[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/rtx_dlc_download.png]]](https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker)
+[[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_dlc_download.png]]](https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker)
 
 Please keep in mind that the tracker files are relatively big (~2 GB), so make sure you have enough space on your hard drive.
 
 Make sure the DLC is **DOWNLOADED** and **INSTALLED** before starting VTube Studio (checkmark set in the DLC window):
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/rtx_tracker_dlc_installed.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_tracker_dlc_installed.png]]
 
 # How to use this?
 
 The NVIDIA Broadcast tracker can be started just like the regular OpenSeeFace webcam tracker. Just select **"RTX - NVIDIA Broadcast"** after clicking the **"Tracking Type"** button (see 1). This will only be available if you actually have a RTX-supported GPU.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/rtx_ui_explanation.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_ui_explanation.png]]
 
 1. Click this button to select the new NVIDIA Broadcast tracker. Will not be available if your GPU is not supported.
 2. The tracking type. Only "Face Tracking" will be available here if you use the NVIDIA Broadcast tracker. Hand tracking is currently not supported when using the NVIDIA Broadcast tracker.
@@ -77,17 +77,17 @@ If your camera has a "low-light compensation" mode, make sure it is turned off. 
 
 You can open the camera settings window by clicking the small gear icon in the bottom right of the tracking preview window in VTube Studio.
 
-<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/tracker_webcam_config_win.png" width="490" /> 
+<img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tracker_webcam_config_win.png" width="490" /> 
 
 This will open the following window: (make sure low-light compensation is off)
 
-<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/low_fps_low_light_compensation.png" width="578" /> 
+<img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/low_fps_low_light_compensation.png" width="578" /> 
 
 ### 3) Make sure "Anti-Flicker" is set to 60 Hz
 
 If "Anti-Flicker" is set to 50 Hz, your camera framerate will be capped at 50 FPS.
 
-<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/low_fps_anti_flicker.png" width="578" /> 
+<img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/low_fps_anti_flicker.png" width="578" /> 
 
 ### 4) Install newest camera driver
 
@@ -111,7 +111,7 @@ Some older USB ports are not fast enough to support full 60 FPS streaming at hig
 
 ### 9) Run VTube Studio as admin
 
-Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-as-Admin) for more info.
+Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-as-Admin) for more info.
 
 ### 10) Check your camera in OBS
 
@@ -125,7 +125,7 @@ The file can be found in the `MXTracker` folder next to the `Live2DModels` folde
 
 You can add it like this: (just an example, replace `"vtube studio.exe"` with `"ExpressionApp.exe"`)
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/firewall_config.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/firewall_config.png]]
 
 ## How does this compare to iPhone/iPad tracking?
 

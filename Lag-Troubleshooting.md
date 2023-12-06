@@ -6,7 +6,7 @@ This page contains some things to try if VTube Studio lags on your PC.
 
 On Windows, start VTube Studio as admin. VTube Studio can set its GPU priority to "high", which should prevent other GPU-hungry games from making it lag. However, this only works if VTube Studio is running as admin.
 
-For info on how to start VTube Studio as admin, see [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-as-Admin).
+For info on how to start VTube Studio as admin, see [this page](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-as-Admin).
 
 
 ## Use the "GPU Priority" button
@@ -15,7 +15,7 @@ For info on how to start VTube Studio as admin, see [this page](https://github.c
 
 You can set VTube Studio to have GPU priority if you have a NVIDIA GPU. That can help if you're playing a game at the same time and the game eats all the GPU resources. In the future this will happen automatically, but for now you have to press this button every time you start VTube Studio if you want it to have GPU priority:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/nvidia_gpu_priority_mode.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/nvidia_gpu_priority_mode.png]]
 
 ## Check your logs
 
@@ -31,7 +31,7 @@ Another app that can cause lag is `"RTSS Rivatuner"`, so please be careful with 
 
 If you have Norton/BullGuard installed, make sure the "Game Optimizer" settings are off.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/norton_game_optimizer.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/norton_game_optimizer.png]]
 
 ## Check your security/anti-malware software
 
@@ -68,7 +68,7 @@ NVIDIA G-Sync can cause issues, especially on multi-monitor setups. [Try turning
 
 Make sure whatever game you're playing together with VTube Studio doesn't have the framerate set to unlimited. Try limiting the game FPS to 60 if possible. You can also try limiting the FPS directly in the `Nvidia Control Panel`, which should also work if the game doesn't have FPS settings.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/fps_setting_nvidia_control_panel.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/fps_setting_nvidia_control_panel.png]]
 
 ## Fix the FPS in your GPU driver
 
@@ -78,7 +78,7 @@ For some reason, sometimes the FPS value set in VTube Studio is ignored, causing
 
 HAGS can cause issues when running a game and VTube Studio at the same time. Check Google (or for example [this page](https://www.tenforums.com/tutorials/150440-turn-off-hardware-accelerated-gpu-scheduling-windows-10-a.html)) for info on how to do that.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/gpu_scheduling_off.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/gpu_scheduling_off.png]]
 
 ## Check the framerate in VTube Studio
 
@@ -98,7 +98,7 @@ https://help.steampowered.com/en/faqs/view/3978-072C-18DF-FBF9
 
 ## Start VTube Studio without Steam
 
-Try starting VTube Studio outside of Steam using the `start_without_steam.bat` file. For more info, see this Wiki page: ["Starting without Steam"](https://github.com/DenchiSoft/VTubeStudio/wiki/Starting-without-Steam)
+Try starting VTube Studio outside of Steam using the `start_without_steam.bat` file. For more info, see this Wiki page: ["Starting without Steam"](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-without-Steam)
 
 Also, try starting VTube Studio as admin and see if that helps. You can do that by right, clicking the VTube Studio `.exe` file, clicking `Properties` and checking `Run this program as an administrator` on the `Compatibility` tab. Then, you start it normally using Steam or using the `start_without_steam.bat` as described above.
 

@@ -1,8 +1,8 @@
-**Note:** For general information about Items/Assets (custom JPG or PNG images or GIFs you can attach to your model), see the page ["Item System"](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-System).
+**Note:** For general information about Items/Assets (custom JPG or PNG images or GIFs you can attach to your model), see the page ["Item System"](https://github.com/Mouwoo/VTubeStudio/wiki/Item-System).
 
 ## Item Scenes
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/item_scene_toggle.gif]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/item_scene_toggle.gif]]
 
 You can spawn items (or unload them) via Hotkeys.
 
@@ -12,13 +12,13 @@ To do this, you first have to create an **"Item Scene"**, which is a collection 
 
 To create an _Item Scene_, first load all the items you'd like to include and position them however you want them to be saved, including attaching them to the currently loaded model if you want. Then open this menu and create a new _Item Scene_.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/item_scene_create.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/item_scene_create.png]]
 
 This will open a new window that lets you set up the _Item Scene_ based on the currently loaded items. Click items to remove them from the scene (red) or include them again (blue). The info button ("i") shows information about the respective item, such as the position, rotation, etc.
 
 The number next to the item thumbnail image is the order of the item in the _Item Scene_. When the _Item Scene_ is loaded, this order will be used when spawning items. When the order is already taken, the next higher order will be used until the scene is full.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/item_scene_setup.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/item_scene_setup.png]]
 
 You have to give your _Item Scene_ a name, which will be used to identify the scene. No duplicate names are allowed. Additionally, you can also add a **"Item Scene Group"** (just called **"Group"** from here on, more on that later). If the item is attached to a model, this is also shown in the list as you can see.
 
@@ -26,7 +26,7 @@ After creating the _Item Scene_, you can set up a hotkey that toggles that scene
 
 In this example, the _Item Scene_ **"Beard and Glasses** will be loaded/unloaded when the hotkey is activated. Items that have been loaded as part of an _Item Scene_ can be used like normal items. You can for example delete them from the scene by dragging them out of the window or drop them on the trash can. When pressing the hotkey again and there is still at least one item from that _Item Scene_ loaded, all remaining items from that _Item Scene_ will be unloaded.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/item_scene_hotkey_setup.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/item_scene_hotkey_setup.png]]
 
 ## Item Scene Groups
 
@@ -48,9 +48,9 @@ When an _Item Scene_ is loaded using a hotkey and it contains pinned items not i
 
 ## Can I use have YouTube/Twitch redeems or chat commands that let viewers spawn items?
 
-Yes, that's possible! Just create an item hotkey as described above and then use a [plugin](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins) to let viewers trigger it. You could even set the item scene hotkey to auto-deactivate after a few seconds/minutes.
+Yes, that's possible! Just create an item hotkey as described above and then use a [plugin](https://github.com/Mouwoo/VTubeStudio/wiki/Plugins) to let viewers trigger it. You could even set the item scene hotkey to auto-deactivate after a few seconds/minutes.
 
-For more info, check out the plugins page: https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins
+For more info, check out the plugins page: https://github.com/Mouwoo/VTubeStudio/wiki/Plugins
 
 ## Does loading Item Scenes cause lag?
 
@@ -64,7 +64,7 @@ Open the logs when dropping items on your model to see the ID of the ArtMesh you
 
 There is a menu that lets you exclude ArtMeshes from having items pinned to them:
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vts_model_customize.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vts_model_customize.png]]
 
 ### Alternative: Exclude ArtMeshes from pinning directly in your Live2D model 
 
@@ -73,6 +73,6 @@ If you're making a Live2D model and have layers in the model that you already kn
 * **[NOT GOOD]** Have `vts_ignore_raycast` as part of the ArtMesh ID. VTS does a contains-match, so it can be anywhere in the ID.
 * **[BETTER]** Have `vts_ignore_raycast` somewhere in the UserData field for that ArtMesh. When you export your model, make sure you have `Export UserData file (userdata3.json)` checked. This will give you a `<modelname>.userdata3.json` file that contains the IDs and UserData-tags of tagged ArtMeshes. This is better because it creates an additional JSON file that you can add/remove/modify anytime you want.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vts_ignore_raycast_a.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vts_ignore_raycast_a.png]]
 
 
