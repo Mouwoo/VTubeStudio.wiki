@@ -1,11 +1,11 @@
-The smartphone face tracking is provided by Alter Mocap4Face on Android and Apple ARKit on iOS. ARKit face tracking on iOS is very accurate and fast. The Android-tracking is also pretty good but lacks behind the accuracy of the iOS tracking at the moment. This is partially due to the supported iOS devices having specialized hardware for face tracking (TrueDepth Camera). iOS devices with the A12 chip or newer without the TrueDepth camera are also supported and the tracking quality is roughly the same. Some minor differences may be observed when using the devices in environments with very bad lighting. Generally, both iOS and Android support the basic tracking parameters (mouth, face direction, ...) and some advanced ones, such as tongue tracking, eye tracking, blink tracking and Mouth-X-Position tracking.
+智能手机面部跟踪分别由 Android 上的 Alter Mocap4Face 和 iOS 上的 Apple ARKit 提供。 iOS 上的 ARKit 面部跟踪非常精准且快速。 Android 跟踪也相当不错，但目前缺乏 iOS 跟踪的准确性。部分原因是受支持的 iOS 设备具有用于面部跟踪的专用硬件（原深感相机）。配备 A12 或更新版本芯片但不配备原深感相机的 iOS 设备也受支持，并且跟踪质量大致相同。在光线非常差的环境中使用这些设备时，可能会观察到一些细微的差异。一般来说，iOS 和 Android 都支持基本的跟踪参数（嘴部、面部方向……）和一些高级参数，例如舌头跟踪、眼球跟踪、眨眼跟踪和嘴部X轴跟踪。
  
-In short, iOS devices are generally better. They provide much smoother and more detailed tracking. Newer iPads or iPhones are generally preferable over older ones, as old ones may get warm/hot during usage (see also FAQ). Furthermore, some important features are not supported on Android. If you can, I’d recommend getting a recent (newest gen) iPhone/iPad. 
- 
-Webcam tracking is really good as well but has some disadvantages. Mainly, it puts additional strain on your CPU that you wouldn’t have when the tracking is performed by a connected phone. Also, blink- and eye-tracking are not as accurate as they are on iOS. 
+ 简单来说，iOS 设备总体上更好。它们提供更流畅、更精致的跟踪。较新的 iPad 或 iPhone 通常更受欢迎，因为旧的 iPad 或 iPhone 在使用过程中可能会发热（另请参阅常见问题解答）。此外，Android 不支持一些重要功能。如果可以的话，我建议你购买最新的（最新一代）iPhone/iPad。
 
-For a list of supported parameters on each platform, check out [this page](https://github.com/Denchisoft/VTubeStudio/wiki/VTS-Model-Settings).
+网络摄像头跟踪也不错，但也有一些缺点。主要是会给你的 CPU 带来额外的压力，而当由连接的手机执行跟踪时，CPU 不会承受这种压力。此外，眨眼和眼球追踪不如 iOS 上那么准确。
 
-To add to that, the tracking on iOS is less shaky and needs less smoothing. This results in your model reacting a bit faster and movement looking more natural in general.
+有关每个平台支持的参数列表，请阅读 [这一页](https://github.com/Mouwoo/VTubeStudio/wiki/VTS模型设置)。
 
-**To summarize, if you want to take advantage of high-quality face tracking, the iOS version is the way to go but webcam tracking is also very good and may make things easier for you if your PC is powerful enough to run it.**
+除此之外，iOS 上的跟踪非常稳定，并且不需要过多的平滑度。这可以让你的模型反应更快，运动更自然。
+
+**总之，如果你想使用高质量的面部跟踪，iOS 版本是最好的选择，但网络摄像头跟踪也不错，如果你有足够强大的电脑来运行它，可能会让这件事更加容易。**
