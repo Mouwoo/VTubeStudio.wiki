@@ -1,6 +1,6 @@
 The main use-case of VTube Studio is to use your smartphone for face tracking, render your model in the Mac/PC app and then use OBS (or recording similar software) to stream to YouTube or Twitch. Any Windows/Mac recording software should work with VTube Studio.
 
-For info on how to use OBS (or other recording/streaming software) with VTube Studio, check out the page ["Recording Streaming with OBS"](https://github.com/Mouwoo/VTubeStudio/wiki/Recording-Streaming-with-OBS).
+For info on how to use OBS (or other recording/streaming software) with VTube Studio, check out the page ["Recording Streaming with OBS"](https://github.com/Denchisoft/VTubeStudio/wiki/Recording-Streaming-with-OBS).
 
 If you use an iPhone/iPad for tracking, you can use WiFi or USB to stream the face tracking data to the PC app. On Android, you can only use WiFi.
 
@@ -8,7 +8,7 @@ If you use an iPhone/iPad for tracking, you can use WiFi or USB to stream the fa
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
 VTube Studio uses your local network (TCP/UDP) or USB to send face tracking data from your smartphone to your PC or Mac. Depending on your home network setup, there may be connection issues, most frequently caused by your firewall configuration. For more info, check out the chapter: 
 
-[Connection Issues & Troubleshooting](https://github.com/Mouwoo/VTubeStudio/wiki/Connection-Issues-%26amp%3B-Troubleshooting)
+[Connection Issues & Troubleshooting](https://github.com/Denchisoft/VTubeStudio/wiki/Connection-Issues-%26amp%3B-Troubleshooting)
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
 

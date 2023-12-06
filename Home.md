@@ -1,4 +1,4 @@
-[[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/logo/vts_logo_with_name.png|alt="VTube Studio Logo"|width=630px]]](https://github.com/Mouwoo/VTubeStudio/wiki)
+[[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/logo/vts_logo_with_name.png|alt="VTube Studio Logo"|width=630px]]](https://github.com/Denchisoft/VTubeStudio/wiki)
 
 欢迎使用 **VTube Studio 手册**!!
 

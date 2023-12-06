@@ -8,8 +8,8 @@ VTS 手册
 ### [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 帮助 
 - [Discord](https://discord.gg/VTubeStudio)
 - [推特](https://twitter.com/VTubeStudio)
-- [官方网站](https://Mouwoo.com)
-- [邮箱](mailto:denchi@Mouwoo.com)
+- [官方网站](https://Denchisoft.com)
+- [邮箱](mailto:denchi@Denchisoft.com)
 
 ### [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 文档
 * [[简介&必要环境]]

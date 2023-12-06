@@ -63,7 +63,7 @@ The general idea is:
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
 If your model doesn't move despite the Live2D parameter clearly moving in the VTS model config, the cause is most likely an expression, an animation or the physics system overwriting the value from the face tracking. This is explained in detail in the chapter:
 
-[Interaction between Animations, Expressions, Face Tracking, Physics, etc.](https://github.com/Mouwoo/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
+[Interaction between Animations, Expressions, Face Tracking, Physics, etc.](https://github.com/Denchisoft/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
 ## Supported INPUT parameters (face tracking, etc.)
@@ -71,7 +71,7 @@ If your model doesn't move despite the Live2D parameter clearly moving in the VT
 VTube Studio currently supports the following input parameters that can be mapped to output Live2D parameters. The iOS-only parameters are also marked accordingly in the app.
 
 
-| Parameter Name | Explanation                 | iOS  | Android | Webcam | [Webcam NVIDIA](https://github.com/Mouwoo/VTubeStudio/wiki/NVIDIA-Webcam-Tracker) | [Webcam Mediapipe](https://github.com/Mouwoo/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) |
+| Parameter Name | Explanation                 | iOS  | Android | Webcam | [Webcam NVIDIA](https://github.com/Denchisoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker) | [Webcam Mediapipe](https://github.com/Denchisoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) |
 | --------------- | -------------------------- | ---- | ------- | ------- | ------- | ------- |
 | **FacePositionX**  | horizontal position of face | ✔️  | ✔️      |    ✔️ |✔️ | ✔️|
 | **FacePositionY** | vertical position of face | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
@@ -108,7 +108,7 @@ VTube Studio currently supports the following input parameters that can be mappe
 | **FaceAngry** | detects angry face<br/>(EXPERIMENTAL, not recommended) | ✔️ | ❌ | ❌  |❌  |❌  |
 
 
-The webcam-version of VTube Studio also supports hand-tracking. The hand-tracking parameter list can be found here: https://github.com/Mouwoo/VTubeStudio/wiki/Hand-Tracking
+The webcam-version of VTube Studio also supports hand-tracking. The hand-tracking parameter list can be found here: https://github.com/Denchisoft/VTubeStudio/wiki/Hand-Tracking
 
 ## Hotkey Settings and Types
 
@@ -171,17 +171,17 @@ Various actions can be triggered by hotkeys:
 * **Take Screenshot**
   * Triggers screenshot with the previously set screenshot settings.
 * **Screen Overlay**
-  * Sets the Live2D model display overlay settings to the settings recorded in this hotkey. Will only work on Windows and macOS. For more info, see ["Display Light Overlay"](https://github.com/Mouwoo/VTubeStudio/wiki/Display-Light-Overlay).
+  * Sets the Live2D model display overlay settings to the settings recorded in this hotkey. Will only work on Windows and macOS. For more info, see ["Display Light Overlay"](https://github.com/Denchisoft/VTubeStudio/wiki/Display-Light-Overlay).
 * **Remove all items from scene**
-  * Removes all items from the scene. You can also specify a "Item Scene Group" here so only that group gets deactivated. See also ["Item Scenes & Item Hotkeys"](https://github.com/Mouwoo/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys).
+  * Removes all items from the scene. You can also specify a "Item Scene Group" here so only that group gets deactivated. See also ["Item Scenes & Item Hotkeys"](https://github.com/Denchisoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys).
 * **Toggle Item Scene**
-  * Toggles the specified Item Scene (has to be set up before). See also ["Item Scenes & Item Hotkeys"](https://github.com/Mouwoo/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys).
+  * Toggles the specified Item Scene (has to be set up before). See also ["Item Scenes & Item Hotkeys"](https://github.com/Denchisoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys).
 * **Download random item from Steam Workshop into the scene**
-  * Downloads a randomly selected item from the Steam Workshop into the scene. See also ["Steam Workshop"](https://github.com/Mouwoo/VTubeStudio/wiki/Workshop).
+  * Downloads a randomly selected item from the Steam Workshop into the scene. See also ["Steam Workshop"](https://github.com/Denchisoft/VTubeStudio/wiki/Workshop).
 * **Live2D Item Action**
-  * Triggers a Hotkey in a loaded Live2D Item. For more info, see ["Live2D Items"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Items).
+  * Triggers a Hotkey in a loaded Live2D Item. For more info, see ["Live2D Items"](https://github.com/Denchisoft/VTubeStudio/wiki/Live2D-Items).
 * **ArtMesh Color Preset**
-  * Loads a screen/multiply color preset for the model. Also works with Live2D Items. For more info, see ["Live2D Items"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Items).
+  * Loads a screen/multiply color preset for the model. Also works with Live2D Items. For more info, see ["Live2D Items"](https://github.com/Denchisoft/VTubeStudio/wiki/Live2D-Items).
 * **Toggle Tracker On/Off**
   * Only available on Windows/MacOS. Toggles the selected tracker on/off. Tracker can be WiFi/USB (connected smartphone) or webcam.
 

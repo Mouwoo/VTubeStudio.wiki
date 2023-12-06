@@ -5,7 +5,7 @@ In addition to tracking using OpenSeeFace, VTube Studio now supports high-qualit
 
 Download for free here: https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
 
-If you do not have an RTX GPU, you might want to check out the [Google Mediapipe Tracker](https://github.com/Mouwoo/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) instead for comparable tracking quality.
+If you do not have an RTX GPU, you might want to check out the [Google Mediapipe Tracker](https://github.com/Denchisoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) instead for comparable tracking quality.
 
 <br/>
 
@@ -111,7 +111,7 @@ Some older USB ports are not fast enough to support full 60 FPS streaming at hig
 
 ### 9) Run VTube Studio as admin
 
-Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-as-Admin) for more info.
+Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/Denchisoft/VTubeStudio/wiki/Starting-as-Admin) for more info.
 
 ### 10) Check your camera in OBS
 

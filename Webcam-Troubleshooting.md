@@ -25,7 +25,7 @@ Some antivirus- and other security-apps can block webcam access. Some do so by d
 
 For `"ESET Antivirus"` in particular, make sure to deactivate `Webcam Protection` like this:
 
-[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/eset_antivirus_webcam_fix.png]]
+[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/eset_antivirus_webcam_fix.png]]
 
 ## Install the Visual C++ Redistributable
 
@@ -69,7 +69,7 @@ For now, having this device connected to your PC will cause VTube Studio to cras
 
 ## Try moving the folder
 
-Try moving the VTube Studio folder somewhere else. If it's somewhere in the `Program Files (x86)` folder, move it to the `Program Files` folder and see if that helps. You can always start VTube Studio without Steam like [this](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-without-Steam).
+Try moving the VTube Studio folder somewhere else. If it's somewhere in the `Program Files (x86)` folder, move it to the `Program Files` folder and see if that helps. You can always start VTube Studio without Steam like [this](https://github.com/Denchisoft/VTubeStudio/wiki/Starting-without-Steam).
 
 ## Check the `run.bat` file
 
