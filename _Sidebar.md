@@ -14,7 +14,7 @@ VTS 手册
 ### [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 文档
 * [[简介&必要环境]]
 * [[已知的问题]]
-* [哪里可以获得模型？](https://github.com/Mouwoo/VTubeStudio/wiki/Models)
+* [哪里可以获得模型？](https://github.com/Mouwoo/VTubeStudio/wiki/关于模型)
 * [[Android vs. iPhone vs. 网络摄像头]]
 * [[入门指南]]
 * [[载入自定义模型]]
@@ -22,21 +22,21 @@ VTS 手册
 * [[VTube Studio设置]]
 * [[显示光线叠加]]
 * [[VTS模型设置]]
-* [表情/贴纸](https://github.com/Mouwoo/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
+* [表情/贴纸](https://github.com/Mouwoo/VTubeStudio/wiki/表情与贴纸)
 * [[动画]]
 * [[动画、表情、面部追踪、物理等之间的交互]]
-* [向Mac/PC推流](https://github.com/Mouwoo/VTubeStudio/wiki/Streaming-to-Mac-PC)
-* [使用OBS录制/串流](https://github.com/Mouwoo/VTubeStudio/wiki/Recording-Streaming-with-OBS)
+* [向Mac/PC推流](https://github.com/Mouwoo/VTubeStudio/wiki/向Mac或PC推流)
+* [使用OBS录制/串流](https://github.com/Mouwoo/VTubeStudio/wiki/关于OBS)
 * [[不通过Steam启动应用]]
 * [[以管理员身份启动]]
 * [[恢复旧的VTS版本]]
-* [NVIDIA Broadcast面部捕捉](https://github.com/Mouwoo/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
-* [Google Mediapipe面部捕捉](https://github.com/Mouwoo/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
+* [[NVIDIA Broadcast面部捕捉]]
+* [[Google Mediapipe面部捕捉]]
 * [[Tobii 眼球捕捉]]
 * [[手部捕捉]]
 * [[唇型同步]]
 * [[使用单个网络摄像头或iPhone Android设备控制多个模型]]
-* [连接问题&解决方案](https://github.com/Mouwoo/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
+* [[连接问题&解决方案]]
 * [[截图与分享]]
 * [[道具系统]]
 * [[Live2D道具]]
@@ -46,14 +46,14 @@ VTS 手册
 * [[VNet网络安全]]
 * [[Twitch互动]]
 * [[添加特殊的ArtMesh功能]]
-* [道具场景和道具热键](https://github.com/Mouwoo/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
-* [插件 (YouTube, Twitch等平台)](https://github.com/Mouwoo/VTubeStudio/wiki/Plugins)
+* [[道具场景和道具热键]]
+* [插件 (YouTube, Twitch等平台)](https://github.com/Mouwoo/VTubeStudio/wiki/插件)
 * [[VTube Studi模型文件]]
 * [[在模型间复制配置]]
 * [[将数据传输至VSeeFace]]
-* [Steam创意工坊](https://github.com/Mouwoo/VTubeStudio/wiki/Workshop)
-* [如何解决延迟问题](https://github.com/Mouwoo/VTubeStudio/wiki/Lag-Troubleshooting)
-* [如何解决网络摄像头问题](https://github.com/Mouwoo/VTubeStudio/wiki/Webcam-Troubleshooting)
+* [[Steam创意工坊]]
+* [[如何解决延迟问题]]
+* [[如何解决网络摄像头问题]]
 * [[常见问题]]
 * [[隐私政策、许可与更多条款]]
 
