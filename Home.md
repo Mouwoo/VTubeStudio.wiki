@@ -8,7 +8,7 @@ VTube Studio是一款可用于 **[iPhone/iPad](https://apps.apple.com/us/app/vtu
 
 本在线手册包含了VTube Studio所有功能介绍，以及部分教程。请在主菜单中下滑选择章节。
 
-**因为原中文翻译版本上一次更新是在2019年所以我制作了这个最新版手册的中文翻译**  <br><br>
+**因为原中文翻译版本太久没有更新所以我制作了这个最新版手册的中文翻译**  <br><br>
 **该版本基于英文版手册与原中文版手册**  <br><br>
 **原中文翻译版本：**  <br><br>
 https://github.com/Elegetic/VTubeStudio/wiki
