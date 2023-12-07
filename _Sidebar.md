@@ -22,7 +22,7 @@ VTS 手册
 * [[VTube Studio设置]]
 * [[显示光线叠加]]
 * [[VTS模型设置]]
-* [表情/贴纸](https://github.com/Mouwoo/VTubeStudio/wiki/表情与贴纸)
+* [[按键表情]]
 * [[动画]]
 * [[动画、表情、面部追踪、物理等之间的交互]]
 * [向Mac/PC推流](https://github.com/Mouwoo/VTubeStudio/wiki/向Mac或PC推流)

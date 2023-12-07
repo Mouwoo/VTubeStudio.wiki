@@ -1,4 +1,4 @@
-## Basic Setup
+## 基础设置
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/model_settings_main.jpg" width="290" /> 
@@ -6,36 +6,36 @@
   <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/model_settings_autosetup.jpg" width="290" /> 
 </p>
 
-Once you have loaded a model, you will be able to access the model settings in the VTube Studio model config tab.
+在载入模型之后，你可以在VTube Studio模型设置栏中查看模型设置。
 
-At the top, you can enter a name for your model. This name will be shown in the model selection bar.
-Below that, you can see the name of the Live2D model file and the automatically created VTube Studio model file (VTS model).
+在最上方，你可以给模型命名，该名称会显示在模型选择栏。
+在下方，你可以看到Live2D模型的文件名与自动生成的VTube Studio模型文件（VTS模型）。
 
-You can choose an icon (.jpg or .png, click icon at top right to open file selection) and default idle animation (.motion3.json) for your model. You can choose from any file inside your model folder. 
+你可以选择一个图标（.jpg或.png文件，点击右上角的图标打开文件选择）与模型的默认待机动画（.model3.json）。你可以在模型文件夹中选择任意文件。
 
-You can also run the auto-setup for your VTube Studio model. This will set up your model based on standard Live2D parameter names and values. For more information about these parameters, please see: https://docs.live2d.com/cubism-editor-manual/standard-parametor-list/# 
+你也可以为你的VTube Studio模型进行自动设置。这将根据标准的Live2D参数名称与数值来设置模型。关于这些参数的更多信息，请参见： https://docs.live2d.com/zh-CHS/cubism-editor-manual/standard-parameter-list/
 
-If you change the parameter IDs or ranges, auto-setup will not be able to set up your model and you'll have to do it manually. Even if you use auto-setup, you may have to fine-tune your VTS model to fit your Live2D model.
+如果你修改了参数ID或范围，则无法自动设置模型，需要手动设置。即使使用自动设置，你也可能需要对VTS模型进行微调，以适配Live2D模型。
 
-## Movement Config
+## 模型移动
 
-With the "Movement Config" settings, you can move the model left/right and closer/further away from the screen based on your head position. With the sliders, you can configure how much the model is moved.
+通过“模型移动”设置，你可以根据头部位置将模型向左/向右移动或靠近/远离屏幕。通过滑块，你可以设置模型的移动程度。
 
-## Physics Settings
+## 物理设置
 
-Here, you can boost or reduce the effect of your Live2D physics setup. You can also activate “wind”, which will randomly apply a wind-like force to the physics system. This is experimental and may not look good depending on how your model is set up.
+在这里，你可以提高或降低你的Live2D物理设置的效果。你也可以开启“风”，这将随机对物理系统添加一个近似于风的力。该功能目前处于试验阶段，效果可能不会很好，取决于模型的设置方式。
 
-You can also set a multiplier between 0 and 2 (default is 1) for physics strength and wind strength per physics group in your Live2D model by clicking the small gear icon next to the "Physics Strength" and "Wind Strength" sliders.
+你还可以通过单击“物理强度”和“风强度”滑块旁边的小齿轮图标，为 Live2D 模型中每个物理组的物理强度和风强度设置 0 到 2 之间的乘数（默认为 1）。
 
-VTube Studio used to ignore the Live2D physics setting "Effectiveness". This has been fixed in a recent update. To turn on "Effectiveness", make sure the "Legacy Physics toggle is off.
+VTube Studio曾忽略了Live2D物理设置的“有效性”，这在近期更新中已被修复。 要启用“有效性”设置，请确认未启用“旧版物理”选项。
 
-You can also set the physics framerate for the model here. This allows you to calculate the model physics at a fixed framerate instead of the normal app framerate, which might depend on the monitor refresh rate if you're using VSync. Live2D modellers typically use a certain framerate in the physics editor window when modeling the physics, so you might want to set that same framerate here.
+你还可以在此处设置模型的物理帧速率。这允许你以固定帧速率而不是正常应用程序帧速率计算模型物理，如果你使用垂直同步，这可能取决于屏幕刷新率。 Live2D 建模师在对物理进行建模时通常会在物理编辑器窗口中使用特定的帧速率，因此你可能需要在此处设置相同的帧速率。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/physics_fps_1.png]]
 
-Please note that having this at anything other than "Match App FPS" uses multithreaded physics calculations, which is currently considered experimental. Use with caution and report any issues you have with this in the VTube Studio Discord.
+请注意，在“Match App FPS”以外的任何应用中使用多线程物理计算目前是实验性的。请谨慎使用，并在 VTube Studio Discord 中报告你遇到的任何问题。
 
-## VTS Parameter Setup
+## VTS参数设置
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/model_settings_params.jpg" width="290" /> 
@@ -43,74 +43,73 @@ Please note that having this at anything other than "Match App FPS" uses multith
   <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/model_settings_param_out.jpg" width="290" /> 
 </p>
 
-This is the most important part of your model settings. Here, you set up which face tracking parameters control which Live2D parameters.
+这是你模型设置中最重要的一部分。在这里，你将会设置面部追踪参数对应控制的Live2D参数。
 
-The general idea is:
+总而言之：
 
-* You can freely map any INPUT parameter (face-tracking, mouse, etc.) to any OUTPUT parameter (Live2D parameter).
-* How the values are mapped can be freely configured. For example, the input parameter MouthOpen is within the range [0, 1], with 0 being closed and 1 being all the way open. If your Live2D parameter (for example named ParamMouthOpen) has the range [-10, 10], you could map the ranges so (IN, 0) becomes (OUT, -10) and (IN, 1) becomes (OUT, 10). Or you map it any other way, there are no restrictions. 
-* The red dot will show where the current value is placed within the input and output range.
-* By activating "Limit Range", you can make sure the the input or output values never exceed the range you set for the input or output. This will also cause the value to stop smoothly when approaching the limits.
-* Generally, it is recommended to only change the output range and leave the input range as is.
-* More smoothing will make the movements less shaky but will introduce lag. Experiment with the smoothing values until you find something that works for each parameter. On iOS, you will most likely need very little smoothing.
-* Auto-breath will fade the output parameter up and down in a breath-like motion. No input parameter is required when using this option. Any input will be ignored.
-* Auto-blink will randomly reduce the parameter to zero. This can be combined with an input parameter, but none is necessary.
-* As input parameter, you can choose from a list of available parameters. iOS supports more face tracking parameters than Android (see below).
-* As output parameter, you can choose any Live2D parameter. Each output parameter can only be chosen once, as otherwise you would have multiple input parameters writing to the same output parameter.
+* 你可以自由地将任何输入参数（面部追踪，鼠标等）映射到任何输出参数（Live2D参数）。 
+* 数值的映射方式可以自由配置。例如，输入参数MouthOpen的范围是[0, 1]，0表示关闭，1表示完全张开。如果你的Live2D参数（例如名为ParamMouthOpen）的范围是[-10, 10]，你就可以映射该范围，让(IN, 0)对应(OUT, -10)，(IN, 1)对应(OUT, 10)。或你也可以以其他方式映射它，没有任何限制。
+* 红点将显示值在当前输入和输出范围内的位置。
+* 通过激活“范围限制”，你可以确保输入或输出值不会超过你为之设置的范围。这也会让数值在接近极限使更为平滑地停止。
+* 一般来说，建议只修改输出范围，输入范围保持不变。
+* 更高的平滑度会使动作更少颤抖，但会导致动作滞后。多试验一下平滑度，直到找到适合每个参数的数值。在iOS系统上，你应该几乎不需要调整平滑度。
+* 自动呼吸将使输出参数以类似呼吸的方式浮动。使用该选项时不需要输入参数，任何已输入参数都会被忽略。
+* 自动眨眼将随机把参数减小到零。这可以与任何一个参数相结合，但并非必须。
+* 对于输入参数，你能从可用的参数列表中选择。相较于Android，iOS支持更多的面部追踪参数（见下表）。
+* 至于输出参数，你可以选择任何Live2D参数。每个输出参数只能选择一次，否则将会有多个输入参数写入同一个输出参数。
 
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
-If your model doesn't move despite the Live2D parameter clearly moving in the VTS model config, the cause is most likely an expression, an animation or the physics system overwriting the value from the face tracking. This is explained in detail in the chapter:
+如果你模型的Live2D参数在VTS模型设置中有明显浮动，模型本身却没有移动的话，最有可能的原因是一个表情、动画或物理系统覆盖了面部追踪值。这将在以下章节中详细解释：
 
-[Interaction between Animations, Expressions, Face Tracking, Physics, etc.](https://github.com/Denchisoft/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
+[动画、表情、面部追踪、物理等之间的交互](https://github.com/Mouwoo/VTubeStudio/wiki/动画、表情、面部追踪、物理等之间的交互)
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
-## Supported INPUT parameters (face tracking, etc.)
+## 支持的输入参数（面部追踪等）
 
-VTube Studio currently supports the following input parameters that can be mapped to output Live2D parameters. The iOS-only parameters are also marked accordingly in the app.
+VTube Studio目前支持以下输入参数，可以将它们映射到输出的Live2D参数上。仅iOS支持的参数在应用中也有相应标记。
 
-
-| Parameter Name | Explanation                 | iOS  | Android | Webcam | [Webcam NVIDIA](https://github.com/Denchisoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker) | [Webcam Mediapipe](https://github.com/Denchisoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) |
+| 参数名 | 释义                 | iOS  | Android | 网络摄像头 | [NVIDIA网络摄像头](https://github.com/Mouwoo/VTubeStudio/wiki/NVIDIA-Broadcast面部捕捉) | [Mediapipe网络摄像头](https://github.com/Mouwoo/VTubeStudio/wiki/Google-Mediapipe面部捕捉) |
 | --------------- | -------------------------- | ---- | ------- | ------- | ------- | ------- |
-| **FacePositionX**  | horizontal position of face | ✔️  | ✔️      |    ✔️ |✔️ | ✔️|
-| **FacePositionY** | vertical position of face | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **FacePositionZ** | distance from camera | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **FaceAngleX** | face right/left rotation | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **FaceAngleY** | face up/down rotation | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **FaceAngleZ** | face lean rotation | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **MouthSmile** | how much you're smiling | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **MouthOpen** | how open your mouth is | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **Brows** | up/down for both brows combined | ✔️ | ✔️ | ✔️ |✔️ |✔️ |
-| **MousePositionX** | x-pos. of mouse or finger within set range | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **MousePositionY** | y-pos. of mouse or finger within set range | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **TongueOut** | stick out your tongue | ✔️ | ✔️ | ❌ |❌ | ❌|
-| **EyeOpenLeft** | how open your left eye is | ✔️ | ✔️ | ✔️ |✔️  | ✔️ |
-| **EyeOpenRight** | how open your right eye is | ✔️ | ✔️ | ✔️ |✔️  |✔️  |
-| **EyeLeftX** | eye-tracking | ✔️ | ✔️ | ✔️ |✔️  | ✔️ |
-| **EyeLeftY** | eye-tracking | ✔️ | ✔️ | ✔️ |✔️  |✔️  |
-| **EyeRightX** | eye-tracking | ✔️ | ✔️ | ✔️ | ✔️ |✔️  |
-| **EyeRightY** | eye-tracking | ✔️ | ✔️ | ✔️ |✔️  |✔️ |
-| **CheekPuff** | detects when you puff out your cheeks | ✔️ | ❌ | ❌ | ❌|❌ |
-| **BrowLeftY** | up/down for left brow | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **BrowRightY** | up/down for right brow | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **VoiceFrequency** | depends on detected phonemes | ✔️ | ✔️ | ✔️ |✔️ |✔️ |
-| **VoiceVolume** | how loud microphone volume is | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **FacePositionX**  | 面部水平位置 | ✔️  | ✔️      |    ✔️ |✔️ | ✔️|
+| **FacePositionY** | 面部垂直位置 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **FacePositionZ** | 面部离摄像头距离 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **FaceAngleX** | 面部右/左回转 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **FaceAngleY** | 面部上/下回转 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **FaceAngleZ** | 面部倾斜回转 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **MouthSmile** | 笑容幅度(嘴角间距离) | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **MouthOpen** | 嘴部张开程度 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **Brows** | 双眉共同上/下移动 | ✔️ | ✔️ | ✔️ |✔️ |✔️ |
+| **MousePositionX** | 鼠标或手指在设定范围内的X轴位置 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **MousePositionY** | 鼠标或手指在设定范围内的Y轴位置 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **TongueOut** | 伸出舌头 | ✔️ | ✔️ | ❌ |❌ | ❌|
+| **EyeOpenLeft** | 左眼睁开程度 | ✔️ | ✔️ | ✔️ |✔️  | ✔️ |
+| **EyeOpenRight** | 右眼睁开程度 | ✔️ | ✔️ | ✔️ |✔️  |✔️  |
+| **EyeLeftX** | 左眼球X轴追踪 | ✔️ | ✔️ | ✔️ |✔️  | ✔️ |
+| **EyeLeftY** | 左眼球Y轴追踪 | ✔️ | ✔️ | ✔️ |✔️  |✔️  |
+| **EyeRightX** | 右眼球X轴追踪 | ✔️ | ✔️ | ✔️ | ✔️ |✔️  |
+| **EyeRightY** | 右眼球Y轴追踪 | ✔️ | ✔️ | ✔️ |✔️  |✔️ |
+| **CheekPuff** | 检测腮帮鼓起 | ✔️ | ❌ | ❌ | ❌|❌ |
+| **BrowLeftY** | 左眉上/下移动 | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **BrowRightY** | 右眉上/下移动 | ✔️ | ✔️ | ✔️ | ✔️| ✔️|
+| **VoiceFrequency** | 基于检测到的音素 | ✔️ | ✔️ | ✔️ |✔️ |✔️ |
+| **VoiceVolume** | 麦克风音量响度 | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
 | **VoiceVolume<br/>PlusMouthOpen** | MouthOpen + VoiceVolume | ✔️ | ✔️ | ✔️ |✔️ |✔️ |
 | **VoiceFrequency<br/>PlusMouthSmile** | MouthSmile + VoiceFrequency |✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **VoiceA** | detected phoneme: A | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **VoiceI** | detected phoneme: I | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **VoiceU** | detected phoneme: U | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **VoiceE** | detected phoneme: E | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **VoiceO** | detected phoneme: O | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **VoiceSilence** | detected sound/phoneme: Silence | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
-| **MouthX** | Mouth X position (shift mouth left/right) | ✔️ | ✔️ | ❌ |✔️ |✔️ |
-| **FaceAngry** | detects angry face<br/>(EXPERIMENTAL, not recommended) | ✔️ | ❌ | ❌  |❌  |❌  |
+| **VoiceA** | 检测到的音素：A | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **VoiceI** | 检测到的音素: I | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **VoiceU** | 检测到的音素: U | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **VoiceE** | 检测到的音素: E | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **VoiceO** | 检测到的音素: O | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **VoiceSilence** | 检测到的声音/音素: 静音 | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **MouthX** | 嘴部X轴位置（嘴巴左/右移动） | ✔️ | ✔️ | ❌ |✔️ |✔️ |
+| **FaceAngry** | 检测怒颜<br/>（试验性功能，不推荐） | ✔️ | ❌ | ❌  |❌  |❌  |
 
 
-The webcam-version of VTube Studio also supports hand-tracking. The hand-tracking parameter list can be found here: https://github.com/Denchisoft/VTubeStudio/wiki/Hand-Tracking
+VTube Studio 的网络摄像头版本还支持手部捕捉。手部捕捉参数列表可以在这里找到: https://github.com/Mouwoo/VTubeStudio/wiki/手部捕捉
 
-## Hotkey Settings and Types
+## 热键设置与类型
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hotkey_settings_1.jpg" width="290" /> 
@@ -119,75 +118,74 @@ The webcam-version of VTube Studio also supports hand-tracking. The hand-trackin
 </p>
 
 
-In VTube Studio, you can use hotkeys to trigger various actions. When creating a new hotkey, it is saved in the VTube Studio model configuration file. You can give hotkeys names that are also shown in the logs when the hotkey is activated.
+在VTube Studio中，你可以使用热键来触发各种动作。创建好的热键会被保存在VTube Studio模型配置文件中。你可以给热键命名，当热键被激活时，其名称也会显示在日志中。
 
-There are two ways to trigger hotkeys:
+热键有两种触发方式：
 
 
-* **Keyboard-Hotkeys (PC/Mac only)**
-  * As the name implies, you can trigger hotkeys by pressing keys on your keyboard.
-  * You can set combinations of up to 2 keys.
-  * Keypresses are also read when the VTube Studio window is not in focus, for example when you're playing a game. However, this does not work on macOS.
-  * Also included: Mouse-Hotkeys (right/left/middle click).
+* **键盘热键（仅可用于PC/Mac）**
+  * 正如其名，你可以通过键盘按键来触发热键。
+  * 你可以设置最多两个键的按键组合。 
+  * 即使当VTube Studio窗口不在最前端，比如你在玩游戏时，按键也会被读取。然而，这在macOS上并不适用。
+  * 同时包含：鼠标热键（右键/左键/中键）。
  
-* **On-Screen Button Hotkeys (PC/Mac and smartphones)**
-  * Up to 8 hotkeys can be set as on-screen buttons. They will be shown as semi-transparent white circles on the right of the main screen (see picture 3).
-  * Opacity can be changed. They can also be made invisible.
-  * You can customize the color for each on-screen button.
+* **屏幕按钮热键（PC/Mac和手机端）**
+  * 最多有八个热键可以设置为屏幕按钮热键。它们将在主界面的右侧以半透明形式呈现。（见图三）
+  * 可以调整热键透明度，也能够将其设置为隐形。
+  * 你可以自定义每个屏幕按钮的颜色。
 
-  * If you activate **"Send hotkeys to PC"**, pressing an on-screen hotkey on your smartphone will send a signal to your PC (if connected) that the key with that ID has been pressed. When the model you have loaded on your PC also has on-screen button hotkeys set up, the corresponding key will be triggered.
-  * You do not need to have a model loaded on your smartphone to send hotkey presses to your PC. If no model is loaded, all 8 on-screen buttons will be shown.
+  * 如果你启用了 **“将热键发送到电脑”**，在手机上按下按键将给（已连接的）电脑发送信号，表明该ID所对应的按键已被按下。当电脑上加载的模型也设置了屏幕按钮热键时，对应表情就会被触发。
+  * 发送热键到电脑的手机上并不需要加载模型。若未加载模型，八个屏幕按钮将会全部显示。
 
 ## Hotkey Actions
 
-Various actions can be triggered by hotkeys:
+各种动作都可以通过热键触发：
 
-* **Play Animation (.motion3.json)**
-  * Will play the given animation once (overwrites face tracking)
-* **Change Idle Animation (.motion3.json)**
-  * Will change the currently looping idle animation. Will not be saved into the VTS model configuration.
-* **Set/Unset Expression (.exp3.json)**
-  * Toggles the given expression in the model (overwrites face tracking and animations)
-  * If multiple expressions set the same Live2D parameter to different values, the last expression will decide the value.
-  * More on this in the chapter “Expressions”
-* **Remove all Expressions**
-  * Removes all currently set expressions.
-* **Reload Model Texture**
-  * Reloads the model texture. This means you can modify your model .PNG-texture outside the app and reload it on the fly. Can be used for various cool effects during streams.
-* **Move Model**
-  * Moves the model to the given position/rotation/size.
-  * You can configure a time that the movement should take.
-  * The position for the hotkey can be set using the "Record Position" button, which will save the current model position, rotation and size. The numbers shown are:
-    * x-pos/y-pos/size   rotation
-* **Change Background**
-  * Changes the background to the one you select for this hotkey.
-* **Reload Microphone**
-  * Reloads the currently active microphone used for voice lipsync.
-  * Alternatively, this hotkey can toggle the microphone on and off.
-* **Calibrate Camera**
-  * Triggers camera calibration.
-* **Change VTS Model**
-  * Changes the VTube Studio model to the one you select for this hotkey.
-* **Take Screenshot**
-  * Triggers screenshot with the previously set screenshot settings.
-* **Screen Overlay**
-  * Sets the Live2D model display overlay settings to the settings recorded in this hotkey. Will only work on Windows and macOS. For more info, see ["Display Light Overlay"](https://github.com/Denchisoft/VTubeStudio/wiki/Display-Light-Overlay).
-* **Remove all items from scene**
-  * Removes all items from the scene. You can also specify a "Item Scene Group" here so only that group gets deactivated. See also ["Item Scenes & Item Hotkeys"](https://github.com/Denchisoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys).
-* **Toggle Item Scene**
-  * Toggles the specified Item Scene (has to be set up before). See also ["Item Scenes & Item Hotkeys"](https://github.com/Denchisoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys).
-* **Download random item from Steam Workshop into the scene**
-  * Downloads a randomly selected item from the Steam Workshop into the scene. See also ["Steam Workshop"](https://github.com/Denchisoft/VTubeStudio/wiki/Workshop).
-* **Live2D Item Action**
-  * Triggers a Hotkey in a loaded Live2D Item. For more info, see ["Live2D Items"](https://github.com/Denchisoft/VTubeStudio/wiki/Live2D-Items).
-* **ArtMesh Color Preset**
-  * Loads a screen/multiply color preset for the model. Also works with Live2D Items. For more info, see ["Live2D Items"](https://github.com/Denchisoft/VTubeStudio/wiki/Live2D-Items).
-* **Toggle Tracker On/Off**
-  * Only available on Windows/MacOS. Toggles the selected tracker on/off. Tracker can be WiFi/USB (connected smartphone) or webcam.
+* **播放动画 (.motion3.json)**
+  * 会播放一次指定动画（覆盖面部追踪数据）。
+* **切换待机动画 (.motion3.json)**
+  * 将切换当前正在循环的待机动画。不会被保存到VTS模型默认设置中。
+* **设置/移除表情 (.exp3.json)**
+  * 切换模型中的指定表情（覆盖面部追踪数据与动画）。
+  * 如果多个表情将同一个Live2D参数设置为不同值，最后一个表情将会决定最终值。
+  * 更多参见“表情”章节。
+* **移除所有表情**
+  * 移除所有当前设置的表情。
+* **重新载入模型纹理**
+  * 重新载入模型纹理。这意味着你可以在应用外修改模型的.PNG纹理并进行实时重载，可以借此在直播中实现各种炫酷效果。
+* **移动模型**
+  * 移动模型到指定位置/角度/尺寸。
+  * 你可以设置每次运动所使用的时长。 
+  * 该热键的位置可以通过“记录位置”按钮来设置，它将保存当前模型的位置、角度和尺寸。数字所对应的是：
+    * X方向位置/Y方向位置/尺寸   旋转角度
+* **切换背景**
+  * 将当前背景改为你在热键中选择的背景。
+* **重新载入麦克风**
+  * 重新加载当前用于唇音同步的麦克风。
+* **校准摄像头**
+  * 启动摄像头校准。
+* **切换VTS模型**
+  * 将当前的VTube Studio模型改为在热键中选择的模型。
+* **截图**
+  * 用先前的截图设置进行截图。
+* **屏幕光源着色**
+  * 将 Live2D 模型光源叠加设置为此热键中记录的预设。仅适用于 Windows 和 macOS。参阅 ["显示光线叠加"](https://github.com/Mouwoo/VTubeStudio/wiki/显示光线叠加)。
+* **从场景中移除所有挂件**
+  * 从场景中移除所有挂件。你还可以在此处指定“挂件场景组”，以便使仅该组被停用。参阅 ["道具场景和道具热键"](https://github.com/Mouwoo/VTubeStudio/wiki/道具场景和道具热键)。
+* **切换挂件场景**
+  * 切换指定的项目场景（必须提前进行设置）。参阅 ["道具场景和道具热键"](https://github.com/Mouwoo/VTubeStudio/wiki/道具场景和道具热键)。
+* **随机载入创意工坊里的挂件**
+  * 将 Steam 创意工坊中随机选择的项目下载到场景中。参阅 ["Steam创意工坊"](https://github.com/Mouwoo/VTubeStudio/wiki/Steam创意工坊)。
+* **Live2D 挂件动作**
+  * 在加载的 Live2D 挂件中触发热键。有关详细信息，请参阅["Live2D道具"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D道具)。
+* **ArtMesh 颜色预设**
+  * 加载模型的屏幕/多重颜色预设。也适用于 Live2D 项目。有关详细信息，请参阅 ["Live2D道具"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D道具)。
+* **虚拟摄像头 开/关**
+  * 仅适用于 Windows/MacOS。打开/关闭选定的虚拟摄像头。虚拟摄像头可以是 WiFi/USB（连接的智能手机）或网络摄像头。
 
-For animations and expressions, there are a few extra settings you can use to customize fade times and animation playback behavior. For example, you can stop animations/expressions after a certain number of seconds or once the button is let go.
+对于动画和表情，你可以用额外设置来自定义淡出时间和播放形式。例如，你可以在固定秒数或松开按键后停止动画/表情。
 
-For animations specifically, you can set them to **stop on the last frame**. This will stop the animation on the last frame once playback has finished and hold all parameters there until you press the hotkey again. **All Live2D parameters used in face-tracking for your model will not be affected by this** and fade back automatically after the animation has finished playing regardless.
+特别是对于动画，你可以将它们设置为 **在最后一帧停止**。这将使动画在最后一帧停下并保持所有参数，直至再次按下热键。**所有被用于面部追踪的Live2D参数则不会受此影响** 并会在动画播放结束后自动恢复。
 
 
 
