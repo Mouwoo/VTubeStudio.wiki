@@ -1,14 +1,15 @@
-## What is the Tobii Tracker?
+## 什么是 Tobii 追踪器？
 
-On **Windows**, you can use a [Tobii Eye Tracker 5 or 4C](https://gaming.tobii.com/product/eye-tracker-5/) to improve your eye- and head-tracking data.
+在 **Windows**上, 你可以使用 [Tobii Eye Tracker 5 或 4C](https://gaming.tobii.com/product/eye-tracker-5/) 来改进您的眼睛和头部跟踪数据。
 
-Other Tobii trackers are **NOT OFFICIALLY SUPPORTED OR TESTED**.
+其他 Tobii 追踪器 **未得到官方支持或测试**。
 
-These are special trackers you can attach to the bottom of your screen. They don't do any facial feature tracking (like mouth, brows, etc.) but they can provide **very accurate tracking** of your **head-position/rotation** and **eye-gaze-position** on your screen. 
+这些是特殊的跟踪器，您可以将其附加到屏幕底部。它们不进行任何面部特征跟踪（例如嘴巴、眉毛等），但可以 **非常准确地跟踪**您的 **头部位置/旋转和眼睛在屏幕上的注视位置**。 
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tobii_tracker_img.png|alt="Tobii Eye Tracker 5"]]
 
-_**IMPORTANT:**_ If you use a **Tobii 4C Tracker**, you need to install the special beta driver version of **Tobii Experience** if you want to use head-tracking in addition to eye-tracking. For more info, check [this page](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core). This will also be described in more detail below.
+_**重要提示:**_ 如果你使用 **Tobii 4C 追踪器**, 并且除了眼动追踪之外还想使用头部追踪，则需要安装特殊的 Beta 版驱动程序版本的 **Tobii Experience**。 For more info, check [this page](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core). This will also be described in more detail below.
+欲了解更多信息，请查看此页面。这也将在下面更详细地描述。
 
 ## How do I use it?
 
