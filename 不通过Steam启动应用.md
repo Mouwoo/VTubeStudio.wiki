@@ -1,8 +1,8 @@
-VTube Studio is only available via Steam and all updates will distributed that way. However, once downloaded, **you can start VTube Studio without Steam**.
+VTube Studio仅通过Steam发行，所有更新也以该形式分发。然而，在下载后，**你可以不通过Steam直接启动VTube Studio**。
 
-**Note:** [Multiplayer (VNet)](https://github.com/Mouwoot/VTubeStudio/wiki/Multiplayer) functionality will not be available when VTube Studio is started without Steam.
+**注意:** 当 VTube Studio 不通过 Steam 启动时，[多人游戏 (VNet)](https://github.com/Mouwoo/VTubeStudio/wiki/多人联机) 功能将不可用。
 
-Use the `start_without_steam.bat` file next to the main VTube Studio `.exe`. 
+使用 VTube Studio `.exe` 旁边的 `start_without_steam.bat` 文件。 
 
 <br/>
 <p align="center">
@@ -10,13 +10,14 @@ Use the `start_without_steam.bat` file next to the main VTube Studio `.exe`.
 </p>
 <br/>
 
-On macOS, it is located here: `~/Library/Application Support/Steam/steamapps/common/VTube Studio`. Since the "Library" folder is hidden on macOS, it can be a bit hard to access. Please take a look at this page for details on how to access it: https://forums.macrumors.com/threads/how-to-find-steam-apps-folder-location-on-mac.2303715/
+在 macOS 上，该文件位于： ~/Library/Application Support/Steam/steamapps/common/VTube Studio 。由于“Library”文件夹在 macOS 上是隐藏的，因此访问起来可能有点困难。请查看此页面，了解如何访问它的详细信息：https://forums.macrumors.com/threads/how-to-find-steam-apps-folder-location-on-mac.2303715/
+在 macOS 上，该文件位于: `~/Library/Application Support/Steam/steamapps/common/VTube Studio`. 由于“Library”文件夹在 macOS 上是隐藏的，因此访问起来可能有点困难。了解该如何访问的详细信息请查看此页面: https://forums.macrumors.com/threads/how-to-find-steam-apps-folder-location-on-mac.2303715/
 
-### Starting VTube Studio multiple times
+### 启动多个VTube Studio
 
-Using the `start_without_steam` file, you can even start VTube Studio multiple times.
+你可以使用 `start_without_steam` 文件启动多个 VTube Studio。
 
-If you have started VTube Studio once (with or without Steam), you can also start VTube Studio multiple times using the "Start VTube Studio" button on the first config tab.
+如果你已经启动了一个 VTube Studio（无论是否通过 Steam），你还可以使用第一个配置选项卡上的“多开 VTube Studio”按钮启动多个 VTube Studio。
 
 <br/>
 <p align="center">
@@ -24,10 +25,10 @@ If you have started VTube Studio once (with or without Steam), you can also star
 </p>
 <br/>
 
-When you start multiple instances of VTube Studio, the ports for the network server and API you selected will already be taken, so they will be started on the next available port.
+当你启动多个 VTube Studio 时，由于网络服务器和 API 的端口已经被占用，所以它们将在下一个可用端口上启动。
 
-Then you can use multiple webcams or multiple smartphones to control the models. You can also use one webcam to control multiple instances of VTube Studio.
-When you start VTube Studio multiple times, the windows will have different titles (Windows-only, not supported on macOS) so they can easily be captured separately by OBS.
+你可以使用多个网络摄像头或手机（在不同端口上）控制不同的VTube Studio进程。你也可以在多个VTube Studio中使用同一个网络摄像头。
+当你启动多个 VTube Studio 时，窗口将具有不同的标题（仅限 Windows，macOS 不支持），因此 OBS 可以分别捕获这些窗口。
 
 <br/>
 <p align="center">
@@ -35,9 +36,9 @@ When you start VTube Studio multiple times, the windows will have different titl
 </p>
 <br/>
 
-You can now use multiple webcams or smartphones (on different ports) to control the different VTube Studio instances. You can also use one webcam or iPhone/Android device in multiple VTube Studio instances so they use the same tracking data. In that case, the face tracking is only executed once so there is no additional CPU overhead.
+你现在可以使用多个网络摄像头或手机（在不同端口上）控制不同的VTube Studio进程。你也可以在多个VTube Studio中使用同一个网络摄像头，这样它们就会使用相同的追踪数据。在这种情况下，摄像头只会执行一次面部追踪，所以不会有额外的CPU负荷。
 
-To learn how to do that, please check out the page about [controlling multiple models with one webcam or smartphone](https://github.com/Mouwoot/VTubeStudio/wiki/Controlling-multiple-models-with-one-Webcam-or-iPhone-Android-device).
+要了解如何执行此操作，请查看 [使用单个网络摄像头或iPhone-Android设备控制多个模型](https://github.com/Mouwoo/VTubeStudio/wiki/使用单个网络摄像头或iPhone-Android设备控制多个模型)页面。
 
 <br/>
 <p align="center">
@@ -45,4 +46,4 @@ To learn how to do that, please check out the page about [controlling multiple m
 </p>
 <br/>
 
-If you've bought the `Remove Watermark DLC`, you'll have to start the app at least once with Steam, afterwards that DLC will also be available for use without Steam (and completely offline) on that PC.
+如果你购买了 `去除水印 DLC` ，则必须通过 Steam 启动该应用程序至少一次，之后该 DLC 也可以在该 PC 上在没有 Steam 的情况下使用（并且完全离线）。

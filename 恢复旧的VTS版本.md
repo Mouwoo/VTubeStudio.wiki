@@ -1,25 +1,25 @@
-Starting with updates after **VTube Studio 1.26.11**, you will be able to restore old versions of VTube Studio on Steam (macOS and Windows). This will be possible for versions of VTube Studio released **after June 14th, 2023**.
+从 **VTube Studio 1.26.11** 版本更新开始，你将能够在 Steam（macOS 和 Windows）上恢复旧版本的 VTube Studio。适用于 **2023 年 6 月 14 日之后**发布的 VTube Studio 版本。
 
-In general, I would recommend always staying on the newest version and reporting any bugs you find in the [VTube Studio Discord](https://discord.gg/VTubeStudio) so they can be fixed as soon as possible. But in some emergency situations, it can make sense to do a temporary rollback to an old version that worked better for you.
+一般来说，我建议始终保持最新版本，并在 [VTube Studio Discord](https://discord.gg/VTubeStudio) 中报告你发现的任何错误，以便我们尽快修复。但在某些紧急情况下，可以尝试临时回滚到更适合你的旧版本。
 
-Keep in mind that for [VNet Multiplayer](https://github.com/Denchisoft/VTubeStudio/wiki/Multiplayer) to work properly, all collab participants should be on the same VTube Studio version, although some versions may be compatible if they use the same VNet netcode version.
+请记住，要使 [VNet 多人联机](https://github.com/Mouwoo/VTubeStudio/wiki/多人联机) 正常工作，所有协作参与者都应使用相同版本的 VTube Studio，但如果某些版本使用相同的 VNet 网络代码版本，那么它们可能兼容。
 
-If you are on an **old version** branch of VTube Studio, **Steam will no longer automatically update VTube Studio** and you will **not receive any further updates and bugfixes** until you switch back to the normal public version.
+如果你使用的是 VTube Studio 的 **旧版本** 分支，那么 **Steam 将不再自动更新 VTube Studio**，并且你将**不会收到任何进一步的更新和错误修复**，直到你切换回正常的公共版本。
 
-There is also no guarantee that these old Steam versions will stay compatible with **VNet** and the **iOS** and **Android** apps forever, so only roll back if there is no other option for you and return to the current public version again as soon as you can.
+也不能保证这些旧的 Steam 版本将永远与 **VNet** 以及 **iOS** 和 **Android** 应用保持兼容，因此应该在没有其他选项时才选择回滚，并尽快再次返回到当前的公共版本。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/steam_vts_old_versions_1.png]]
 
-## How do I restore old versions?
+## 如何恢复旧版本？
 
-⚠️ **Important:** Before switching to an old version, make safety copies of all your models, items and backgrounds!! That means make copies of your `Live2DModels`, `Items` and `Backgrounds` folders somewhere outside of the VTube Studio Steam folder. Switching versions will not delete any files, but it's best to be on the safe side since there HAVE been reports of Steam updates randomly deleting model files!! ⚠️ 
+⚠️ **重要提示:** 在切换到旧版本之前，请为你所有的模型、物品和背景进行备份！！ 将你的 `Live2DModels`, `Items` 和 `Backgrounds` 文件夹复制到VTube Studio Steam 文件夹之外的某个地方。切换版本不会删除任何文件，但最好是安全起见，因为有反馈称 Steam 更新随机删除模型文件！！⚠️ 
 
-Old versions are available as **Steam beta branches**.
+旧版本可通过 **Steam 测试版**使用。
 
-In your Steam game library, right-click `VTube Studio` and select `Properties...` → `Betas`. There, you will find a dropdown list showing old versions.
+在你的 Steam 游戏库中，右键单击`VTube Studio`，然后选择`属性...`→`测试版`。在那里，你会找到一个显示旧版本的下拉列表。
 
-You can change back to the normal branch at any time by selecting `None` as beta.
+你可以随时通过选择`无`作为测试版来更改回正常分支。
 
-And again, please make sure to have safety copies of all your assets BEFORE attempting to switch to old versions of VTube Studio.
+同样，在尝试切换到旧版本的 VTube Studio 之前，请确保所有文件数据都有备份。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/steam_vts_old_versions_2.png]]
