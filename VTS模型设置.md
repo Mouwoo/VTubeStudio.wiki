@@ -97,7 +97,7 @@ VTube Studio目前支持以下输入参数，可以将它们映射到输出的Li
 | **VoiceVolume** | 麦克风音量响度 | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
 | **VoiceVolume<br/>PlusMouthOpen** | MouthOpen + VoiceVolume | ✔️ | ✔️ | ✔️ |✔️ |✔️ |
 | **VoiceFrequency<br/>PlusMouthSmile** | MouthSmile + VoiceFrequency |✔️ | ✔️ | ✔️ | ✔️| ✔️|
-| **VoiceA** | 检测到的音素：A | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
+| **VoiceA** | 检测到的音素: A | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
 | **VoiceI** | 检测到的音素: I | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
 | **VoiceU** | 检测到的音素: U | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
 | **VoiceE** | 检测到的音素: E | ✔️ | ✔️ | ✔️ | ✔️|✔️ |
