@@ -41,16 +41,16 @@
 
 # 如何使用？
 
-NVIDIA Broadcast 跟踪器可以像常规 OpenSeeFace 网络摄像头跟踪器一样启动。单击 **“跟踪类型”**按钮后，选择 **“RTX - NVIDIA Broadcast”**（参见 1）。仅当你实际拥有支持 RTX 的 GPU 时，此功能才可用。
+NVIDIA Broadcast 跟踪器可以像常规 OpenSeeFace 网络摄像头跟踪器一样启动。单击 **"跟踪类型"**按钮后，选择 **"RTX - NVIDIA Broadcast"**（参见 1）。仅当你实际拥有支持 RTX 的 GPU 时，此功能才可用。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_ui_explanation.png]]
 
 1. 单击此按钮可选择 NVIDIA Broadcast 跟踪器。如果你的 GPU 不支持，则不可用。
-2. 跟踪类型。如果你使用 NVIDIA Broadcast 跟踪器，此处仅提供“面部跟踪”。使用 NVIDIA Broadcast 跟踪器时，目前不支持手部跟踪。
+2. 跟踪类型。如果你使用 NVIDIA Broadcast 跟踪器，此处仅提供"面部跟踪"。使用 NVIDIA Broadcast 跟踪器时，目前不支持手部跟踪。
 3. 如果要限制跟踪 FPS，请使用此滑块进行操作。由于 VTube Studio 会将跟踪数据插值为 60 FPS，因此以高于 30 FPS 的速度运行跟踪不会对模型运动质量产生太大影响。
 4. 跟踪初始化后单击一次。看向相机时单击以设置默认面部姿势和默认混合形状。
 5. 单击此按钮可打开或关闭带有奇怪的面孔的外部跟踪预览窗口（参见图 6）。
-6. 外部跟踪预览窗口。对于检查混合形状是否正确校准非常有用。渲染 3D 脸部需要一些 CPU/GPU 资源，因此如果不需要，大多数时候应该将其关闭。你还可以使用普通的 **“X 按钮”**来关闭此窗口。
+6. 外部跟踪预览窗口。对于检查混合形状是否正确校准非常有用。渲染 3D 脸部需要一些 CPU/GPU 资源，因此如果不需要，大多数时候应该将其关闭。你还可以使用普通的 **"X 按钮"** 来关闭此窗口。
 
 跟踪器初始化并开始跟踪后，你可以单击跟踪预览屏幕（右下角）中的灰色齿轮图标以显示 Windows 网络摄像头配置窗口。
 
@@ -70,9 +70,9 @@ VTube Studio 会将跟踪数据插值至 60 FPS（或任何 VTS 运行速度）�
 
 确保你的 GPU 驱动程序是最新的。你可以通过 [GeForce Experience](https://www.nvidia.com/de-de/geforce/geforce-experience/) 执行此操作，或者直接从此处下载适用于你的 GPU 的最新驱动程序：https://www.nvidia.com/download/index.aspx
 
-### 2) 确保“弱光补偿”已关闭
+### 2) 确保"弱光补偿"已关闭
 
-如果你的相机具有“弱光补偿”模式，请确保它已关闭。否则，你的相机可能会降低帧速率以获得更好的照明。这当然会降低网络摄像头视频质量，所以要小心。有关详细信息，请观看此视频：https://www.youtube.com/watch?v=g02DBKjFXzs
+如果你的相机具有"弱光补偿"模式，请确保它已关闭。否则，你的相机可能会降低帧速率以获得更好的照明。这当然会降低网络摄像头视频质量，所以要小心。有关详细信息，请观看此视频：https://www.youtube.com/watch?v=g02DBKjFXzs
 
 你可以通过单击 VTube Studio 中跟踪预览窗口右下角的小齿轮图标来打开相机设置窗口。
 
@@ -82,9 +82,9 @@ VTube Studio 会将跟踪数据插值至 60 FPS（或任何 VTS 运行速度）�
 
 <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/low_fps_low_light_compensation.png" width="578" /> 
 
-### 3) 确保“抗闪烁”设置为 60 Hz
+### 3) 确保"抗闪烁"设置为 60 Hz
 
-如果“防闪烁”设置为 50 Hz，则你的相机帧速率上限为 50 FPS。
+如果"防闪烁"设置为 50 Hz，则你的相机帧速率上限为 50 FPS。
 
 <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/low_fps_anti_flicker.png" width="578" /> 
 
@@ -98,7 +98,7 @@ VTube Studio 会将跟踪数据插值至 60 FPS（或任何 VTS 运行速度）�
 
 ### 6) 确保你没有在 VTube Studio 中将 FPS 限制滑块设置为较低的值
 
-你可以使用 VTube Studio 中网络摄像头选择屏幕上的“相机 FPS 限制”滑块进一步限制 FPS。确保你没有在那里设置下限。
+你可以使用 VTube Studio 中网络摄像头选择屏幕上的"相机 FPS 限制"滑块进一步限制 FPS。确保你没有在那里设置下限。
 
 ### 7) 尝试其他视频格式和分辨率
 
@@ -157,7 +157,7 @@ NVIDIA追踪器的面部旋转范围也非常大，因此在大多数情况下�
 
 ## NVIDIA Broadcast 面部追踪器会改进吗？
 
-我现在从NVIDIA获得的最新信息是，“虚拟形象和跟踪”是他们现在的首要任务，因此很可能会对这个跟踪器进行改进（这是一个不错的变化，因为苹果从未更新过他们的面部跟踪）。
+我现在从NVIDIA获得的最新信息是，"虚拟形象和跟踪"是他们现在的首要任务，因此很可能会对这个跟踪器进行改进（这是一个不错的变化，因为苹果从未更新过他们的面部跟踪）。
 
 因此，质量/速度的提高是可能的。
 
@@ -169,7 +169,7 @@ NVIDIA追踪器的面部旋转范围也非常大，因此在大多数情况下�
 
 唯一的要求是 NVIDIA RTX 系列 GPU 和网络摄像头（任何网络摄像头都可以）。支持所有 RTX GPU，因此任何 RTX 20 系列、30 系列或（即将推出的）40 系列卡都可以，包括笔记本电脑 GPU。不支持 GTX GPU 或其他供应商的 GPU。目前的 Steam 调查显示，大约 30% 的用户拥有 RTX 卡，并且这一数字随着每一代新的 NVIDIA GPU 的推出而不断增加。
 
-如果你不确定自己是否拥有 RTX GPU，请按照 [本指南](https://www.tomsguide.com/how-to/what-graphics-card-do-i-have) 进行查找。如果你的 GPU 名称以“NVIDIA GeForce RTX”开头，则你拥有受支持的 GPU。
+如果你不确定自己是否拥有 RTX GPU，请按照 [本指南](https://www.tomsguide.com/how-to/what-graphics-card-do-i-have) 进行查找。如果你的 GPU 名称以"NVIDIA GeForce RTX"开头，则你拥有受支持的 GPU。
 
 ## 戴眼镜也能用吗？
 
