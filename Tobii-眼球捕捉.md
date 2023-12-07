@@ -8,8 +8,7 @@
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tobii_tracker_img.png|alt="Tobii Eye Tracker 5"]]
 
-_**重要提示:**_ 如果你使用 **Tobii 4C 追踪器**, 并且除了眼动追踪之外还想使用头部追踪，则需要安装特殊的 Beta 版驱动程序版本的 **Tobii Experience**。 For more info, check [this page](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core). This will also be described in more detail below.
-欲了解更多信息，请查看此页面。这也将在下面更详细地描述。
+_**重要提示:**_ 如果你使用 **Tobii 4C 追踪器**, 并且除了眼动追踪之外还想使用头部追踪，则需要安装特殊的 Beta 版驱动程序版本的 **Tobii Experience**。 了解更多请查看 [此页面](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core). 下面将更详细地描述。
 
 ## How do I use it?
 
