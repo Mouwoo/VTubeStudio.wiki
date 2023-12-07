@@ -1,11 +1,11 @@
 
 <br/>
 
-In addition to tracking using OpenSeeFace, VTube Studio now supports high-quality, high-performance webcam tracking using the new **NVIDIA Broadcast Expression Tracker** for RTX GPUs.
+除了使用 OpenSeeFace 进行跟踪外，VTube Studio 现在还支持使用适用于 RTX GPU 的全新 **NVIDIA Broadcast Expression Tracker** 进行高质量、高性能的网络摄像头跟踪。
 
-Download for free here: https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
+点击这里免费下载： https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
 
-If you do not have an RTX GPU, you might want to check out the [Google Mediapipe Tracker](https://github.com/Denchisoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) instead for comparable tracking quality.
+如果你没有 RTX GPU，你可能需要查看 [Google Mediapipe Tracker](https://github.com/Mouwoo/VTubeStudio/wiki/Google-Mediapipe面部捕捉)以获得相似的跟踪质量。
 
 <br/>
 
@@ -15,180 +15,180 @@ If you do not have an RTX GPU, you might want to check out the [Google Mediapipe
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_on_smol.png]]
 
-(art by [@GiruteaCafe](https://twitter.com/GiruteaCafe))
+(由 [@GiruteaCafe](https://twitter.com/GiruteaCafe)创作)
 
 <br/>
 
-This tracker is using GPU-accelerated NVIDIA machine learning technology, which makes it really fast and performant. Even at 60 FPS, the tracker uses very few CPU/GPU resources, so it's able to run smoothly along any other game.
+该面捕使用 GPU 加速的 NVIDIA 机器学习技术，这使得它非常快速且高性能，即使在 60 FPS 下也只占用很少的 CPU/GPU 资源，因此它能够流畅地运行任何其他游戏。
 
 <br/>
 
 <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/nvidia_tracker_example.gif" width="800" /> 
 
-# How do I get the tracker?
+# 如何获取？
 
-The tracker is only available for Windows and only works with NVIDIA RTX GPUs.
+该跟踪器仅适用于 Windows，并且仅适用于 NVIDIA RTX GPU。
 
-To use it, please download the **free NVIDIA Broadcast Tracker DLC** from here: https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
+请从此处下载**免费 NVIDIA Broadcast Tracker DLC**进行使用: https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker
 
 [[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_dlc_download.png]]](https://store.steampowered.com/app/2178540/VTube_Studio__NVIDIA_Broadcast_Tracker)
 
-Please keep in mind that the tracker files are relatively big (~2 GB), so make sure you have enough space on your hard drive.
+跟踪器文件相对较大（~2 GB），因此请确保你的硬盘上有足够的空间。
 
-Make sure the DLC is **DOWNLOADED** and **INSTALLED** before starting VTube Studio (checkmark set in the DLC window):
+在启动 VTube Studio 之前，请确保 DLC 已下载并安装（在 DLC 窗口中设置复选标记）：
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_tracker_dlc_installed.png]]
 
-# How to use this?
+# 如何使用？
 
-The NVIDIA Broadcast tracker can be started just like the regular OpenSeeFace webcam tracker. Just select **"RTX - NVIDIA Broadcast"** after clicking the **"Tracking Type"** button (see 1). This will only be available if you actually have a RTX-supported GPU.
+NVIDIA Broadcast 跟踪器可以像常规 OpenSeeFace 网络摄像头跟踪器一样启动。单击 **“跟踪类型”**按钮后，选择 **“RTX - NVIDIA Broadcast”**（参见 1）。仅当你实际拥有支持 RTX 的 GPU 时，此功能才可用。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/rtx_ui_explanation.png]]
 
-1. Click this button to select the new NVIDIA Broadcast tracker. Will not be available if your GPU is not supported.
-2. The tracking type. Only "Face Tracking" will be available here if you use the NVIDIA Broadcast tracker. Hand tracking is currently not supported when using the NVIDIA Broadcast tracker.
-3. If you want to limit the tracking FPS, do it using this slider. Since VTube Studio interpolates the tracking data to 60 FPS, running the tracking above 30 FPS does not add much in terms of model movement quality.
-4. Click this once after the tracking has initialized. Click while looking at the camera to set a neutral face pose and neutral blendshapes.
-5. Click this to turn the external tracking preview window with the creepy face on or off (see 6).
-6. The external tracking preview window. Can be useful for checking if the blendshapes are properly calibrated. Rendering the 3D face takes some CPU/GPU resources, so you should have it off most of the time if you don't need it. You can also close this window with the normal **"X button"** to turn it off.
+1. 单击此按钮可选择 NVIDIA Broadcast 跟踪器。如果你的 GPU 不支持，则不可用。
+2. 跟踪类型。如果你使用 NVIDIA Broadcast 跟踪器，此处仅提供“面部跟踪”。使用 NVIDIA Broadcast 跟踪器时，目前不支持手部跟踪。
+3. 如果要限制跟踪 FPS，请使用此滑块进行操作。由于 VTube Studio 会将跟踪数据插值为 60 FPS，因此以高于 30 FPS 的速度运行跟踪不会对模型运动质量产生太大影响。
+4. 跟踪初始化后单击一次。看向相机时单击以设置默认面部姿势和默认混合形状。
+5. 单击此按钮可打开或关闭带有奇怪的面孔的外部跟踪预览窗口（参见图 6）。
+6. 外部跟踪预览窗口。对于检查混合形状是否正确校准非常有用。渲染 3D 脸部需要一些 CPU/GPU 资源，因此如果不需要，大多数时候应该将其关闭。你还可以使用普通的 **“X 按钮”**来关闭此窗口。
 
-Once the tracker has initialized and tracking has started, you can click the gray gear icon in the tracking preview screen (bottom right) to show the Windows webcam config window.
+跟踪器初始化并开始跟踪后，你可以单击跟踪预览屏幕（右下角）中的灰色齿轮图标以显示 Windows 网络摄像头配置窗口。
 
-# FAQ
+# 常见问题
 
-## Is this free?
+## 这个免费吗？
 
-It is free (with the watermark) just like the regular webcam tracking. No additional purchase needed.
+它是免费的（带有水印），就像常规的网络摄像头跟踪一样。无需额外购买。
 
-## Why am I not getting my full webcam FPS?
+## 为什么我无法获得完整的网络摄像头 FPS？
 
-VTube Studio will interpolate tracking data to 60 FPS (or whatever VTS is running at), so even low-FPS webcam tracking data will look smooth. There is very little visible difference between your webcam running at 30 FPS vs. 60 FPS, so if you're not getting the full framerate, it shouldn't be a big issue.
+VTube Studio 会将跟踪数据插值至 60 FPS（或任何 VTS 运行速度），因此即使是低 FPS 网络摄像头跟踪数据也会表现平滑。以 30 FPS 和 60 FPS 运行的网络摄像头之间几乎没有明显的差异，因此如果你没有获得完整的帧速率，那应该不是什么大问题。
 
-However, technically the tracker should be able to run at the full FPS supported by your webcam (up to 60 FPS at least). If that is not the case for you, you can try the following:
+然而，从技术上讲，跟踪器应该能够以网络摄像头支持的完整 FPS 运行（至少高达 60 FPS）。如果你不是这种情况，你可以尝试以下操作：
 
+### 1) 安装最新的NVIDIA GPU驱动
 
-### 1) Install the newest NVIDIA GPU driver
+确保你的 GPU 驱动程序是最新的。你可以通过 [GeForce Experience](https://www.nvidia.com/de-de/geforce/geforce-experience/) 执行此操作，或者直接从此处下载适用于你的 GPU 的最新驱动程序：https://www.nvidia.com/download/index.aspx
 
-Make sure your GPU driver is up to date. You can do that via [GeForce Experience](https://www.nvidia.com/de-de/geforce/geforce-experience/) or directly download the newest driver for your GPU from here: https://www.nvidia.com/download/index.aspx
+### 2) 确保“弱光补偿”已关闭
 
-### 2) Make sure "Low-Light Compensation" is turned off
+如果你的相机具有“弱光补偿”模式，请确保它已关闭。否则，你的相机可能会降低帧速率以获得更好的照明。这当然会降低网络摄像头视频质量，所以要小心。有关详细信息，请观看此视频：https://www.youtube.com/watch?v=g02DBKjFXzs
 
-If your camera has a "low-light compensation" mode, make sure it is turned off. Otherwise your camera may reduce the framerate get better lighting. This could of course decrease the webcam video quality, so be careful. For more info, check this video: https://www.youtube.com/watch?v=g02DBKjFXzs
-
-You can open the camera settings window by clicking the small gear icon in the bottom right of the tracking preview window in VTube Studio.
+你可以通过单击 VTube Studio 中跟踪预览窗口右下角的小齿轮图标来打开相机设置窗口。
 
 <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/tracker_webcam_config_win.png" width="490" /> 
 
-This will open the following window: (make sure low-light compensation is off)
+这将打开以下窗口：（确保弱光补偿已关闭）
 
 <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/low_fps_low_light_compensation.png" width="578" /> 
 
-### 3) Make sure "Anti-Flicker" is set to 60 Hz
+### 3) 确保“抗闪烁”设置为 60 Hz
 
-If "Anti-Flicker" is set to 50 Hz, your camera framerate will be capped at 50 FPS.
+如果“防闪烁”设置为 50 Hz，则你的相机帧速率上限为 50 FPS。
 
 <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/low_fps_anti_flicker.png" width="578" /> 
 
-### 4) Install newest camera driver
+### 4) 安装最新的摄像头驱动
 
-If your camera has a special driver or software, download and install it. For Logitech cameras for example, that would be Logitech G HUB.
+如果你的相机有特殊的驱动程序或软件，请下载并安装它。例如，对于罗技相机，那就是罗技 G HUB。
 
-### 5) Make sure your camera actually supports that FPS
+### 5) 确保你的相机确实支持该FPS
 
-Double-check in VTube Studio that your camera actually has that FPS setting available. If it's not in the listed settings, your camera doesn't support it.
+在 VTube Studio 中仔细检查你的相机是否确实具有可用的 FPS 设置。如果它不在列出的设置中，则你的相机不支持它。
 
-### 6) Make sure you don't have the FPS limit slider set to something low in VTube Studio
+### 6) 确保你没有在 VTube Studio 中将 FPS 限制滑块设置为较低的值
 
-You can further limit FPS with the "Camera FPS Limit" slider on the webcam selection screen in VTube Studio. Make sure you have no low limit set there.
+你可以使用 VTube Studio 中网络摄像头选择屏幕上的“相机 FPS 限制”滑块进一步限制 FPS。确保你没有在那里设置下限。
 
-### 7) Try other video formats and resolutions.
+### 7) 尝试其他视频格式和分辨率
 
-If your camera supports multiple video formats, try the other ones. MJPEG for example can be a bit slow. You can also try lowering the resolution. There is very little to no tracking quality difference between 1080p and 720p.
+如果你的相机支持多种视频格式，请尝试其他格式。例如，MJPEG 可能有点慢。你也可以尝试降低分辨率。1080p 和 720p 之间的跟踪质量差异很小甚至没有。
 
-### 8) Try a different USB port
+### 8) 尝试使用不同的 USB 端口
 
-Some older USB ports are not fast enough to support full 60 FPS streaming at high resolutions since that can be a lot of data. Make sure you're not using a USB extension cord or USB hub and the camera is directly connected to your PC's USB ports at the back.
+一些较旧的 USB 端口速度不够快，无法以高分辨率支持完整的 60 FPS 流，因为这可能是数据流过大。确保你没有使用 USB 延长线或 USB 集线器，并且相机直接连接到电脑背面的 USB 端口。
 
-### 9) Run VTube Studio as admin
+### 9) 以管理员身份运行 VTube Studio
 
-Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/Denchisoft/VTubeStudio/wiki/Starting-as-Admin) for more info.
+有时，以管理员身份启动 VTube Studio 会有所帮助。查看 [此页面](https://github.com/Mouwoo/VTubeStudio/wiki/以管理员身份启动) 以获取更多信息。
 
-### 10) Check your camera in OBS
+### 10) 在 OBS 中检查你的相机
 
-Open your webcam in OBS and check if it's actually giving you the expected FPS there. 
+在 OBS 中打开你的网络摄像头，检查它是否真的为你提供了预期的 FPS。
 
-## Why does the tracker not start up even though my webcam light is turning on?
+## 为什么即使我的网络摄像头灯亮起，追踪器也无法启动？
 
-The tracker sends the tracking data to VTube Studio via your local network, so your Windows firewall may be blocking it. Make sure `"ExpressionApp.exe"` is added as firewall exception.
+跟踪器通过你的本地网络将跟踪数据发送到 VTube Studio，因此你的 Windows 防火墙可能会阻止它。确保添加 `"ExpressionApp.exe"` 
+为防火墙例外。
 
-The file can be found in the `MXTracker` folder next to the `Live2DModels` folder. If it already is added, **try re-adding it**. Sometimes Windows invalidates these entries when the .exe file is modified by an update.
+该文件可以在 `Live2DModels` 文件夹旁边的 `MXTracker` 文件夹中找到。如果已添加，请 **尝试重新添加**。有时，当 .exe 文件被更新修改时，Windows 会使这些条目无效。
 
-You can add it like this: (just an example, replace `"vtube studio.exe"` with `"ExpressionApp.exe"`)
+你可以这样进行添加: (只是一个例子, 将 `"vtube studio.exe"` 替换为 `"ExpressionApp.exe"`)
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/firewall_config.png]]
 
-## How does this compare to iPhone/iPad tracking?
+## 与iPhone / iPad跟踪比较？
 
-In terms of tracking quality, it's very similar. Mouth-tracking is very accurate and so is eye-tracking. Blink-tracking works well. Wink-tracking is fine too, but as always, depending on your eye shape/size it may work better or worse. You'll just have to try it out and see for yourself.
+在跟踪质量方面，它们非常相似。嘴巴追踪非常准确，眼球追踪也是如此。眨眼跟踪也很好，但一如既往的，根据你的眼睛形状/大小，它可能会更好或更差。你需要尝试一下，亲眼看看。
 
-The face rotation range of the NVIDIA tracker is also very big so it's unlikely to lose tracking in most situations, even with fast face movement. I tried shaking my head really fast until I got a headache and never managed to make it lose tracking.
+NVIDIA追踪器的面部旋转范围也非常大，因此在大多数情况下，即使面部移动速度很快，也不太可能丢失跟踪。我试着快速摇头，直到我头痛，从来没有设法让它失去跟踪。
 
-It supports the same parameters you have with iOS tracking, including **"Mouth X"** and **individual brow tracking**, but it **DOES NOT** currently support **cheek puff** and **tongue-tracking**. The tracker is in active development, so it is likely that those will be added eventually.
+它支持与 iOS 跟踪相同的参数，包括 **"Mouth X"** 和 **单边眉毛追踪**，但它目前 **不支持** **脸颊鼓起**和 **舌头跟踪**s。该跟踪器正在积极开发中，因此很可能最终会添加这些跟踪器。
 
-## So why would I still want an iPhone?
+## 所以我还需要iPhone吗？
 
-With the iPhone, all tracking is done entirely on the phone, so VTube Studio in your PC will run with minimal CPU/GPU usage. This new NVIDIA tracker is very performant, but there is still some CPU/GPU usage.
+使用 iPhone，所有跟踪都完全在手机上完成，因此 PC 中的 VTube Studio 将以最少的 CPU/GPU 使用率运行。这款新的NVIDIA跟踪器性能非常高，但仍会占用一些CPU / GPU资源。
 
-If you already have an iPhone and you're fine with the tracking and setup, I would recommend sticking with that.
+如果你已经拥有iPhone并且对跟踪和设置感到满意，我建议你继续使用。
 
-Not having to use multiple devices is really nice though, so definitely give the new tracker a try as well, maybe it could be a good alternative for you.
+不过，不必使用多个设备真的很好，所以一定要尝试一下新的跟踪器，也许它对你来说可能是一个不错的选择。
 
-## Is VBridger supported?
+## 是否支持VBridger？
 
-For the initial release, probably not. But I'll definitely give the VBridger-team access to everything required to make VBridger work with the new tracker so they can add support after the initial release if they want. We'll have to figure out how that's going to work, but there are a couple good ways I think. Shouldn't be too hard.
+对于初始版本，可能不是。但我肯定会支持VBridger团队让VBridger与新跟踪器联动，这样他们就可以在初始版本发布后添加支持。我们必须弄清楚这将如何运作，但我认为有几个好方法，应该不会太难。
 
-I do not have any plans to add blendshape customization or curve editors directly in VTube Studio.
+我没有计划直接在 VTube Studio 中添加混合形状自定义或曲线编辑器。
 
-## What CPU/GPU usage can I expect?
+## 预计 CPU/GPU 占用率是多少？
 
-It depends on your CPU/GPU, but it should be fairly minimal, even at high framerates. On my RTX 3080, running the tracker at 60 FPS and at 1920x1080 webcam resolution, both CPU and GPU usage stay below 10%.
+这取决于你的 CPU/GPU，但即使在高帧速率下，它也应该相当小。在我的 RTX 3080 上，以 60 FPS 和 1920x1080 网络摄像头分辨率运行跟踪器，CPU 和 GPU 使用率均保持在 10% 以下。
 
-A lot of the tracking system (but not all of it) can be executed on the machine-learning-optimized **tensor-cores** of your NVIDIA RTX GPU. They aren't used by most video games, so they don't interfere with your gaming.
+许多跟踪系统（但不是全部）可以在 NVIDIA RTX GPU 的机器学习优化 **张量核心**上执行。大多数视频游戏都不使用它们，因此它们不会干扰你的游戏。
 
-## Will the NVIDIA Broadcast face tracker be improved?
+## NVIDIA Broadcast 面部追踪器会改进吗？
 
-The latest info I have from NVIDIA right now is that "virtual avatars and tracking" are a big priority for them right now, so it is likely that there will be improvements to this tracker (which is kind of a nice change seeing how Apple haven't ever updated their face tracking).
+我现在从NVIDIA获得的最新信息是，“虚拟形象和跟踪”是他们现在的首要任务，因此很可能会对这个跟踪器进行改进（这是一个不错的变化，因为苹果从未更新过他们的面部跟踪）。
 
-So improvements in quality/speed are likely.
+因此，质量/速度的提高是可能的。
 
-## What about hand tracking?
+## 关于手部追踪?
 
-That isn't currently supported with this tracker but NVIDIA are experimenting with various tracking types, so I would not be surprised if it's added eventually. I don't have any info about it though.
+该跟踪器目前不支持此功能，但 NVIDIA 正在尝试各种跟踪类型，因此如果最终添加它，我不会感到惊讶。不过我没有任何相关信息。
 
-## What do I need?
+## 需要准备什么？
 
-The only requirement is a NVIDIA RTX Series GPU and a webcam (any webcam will do). All RTX GPUs are supported, so any RTX 20-series, 30-series or (upcoming) 40-series card will do, including laptop GPUs. GTX GPUs or GPUs from other vendors are not supported. Current Steam surveys show that about 30% of users have RTX cards and that number is increasing with each new NVIDIA GPU generation.
+唯一的要求是 NVIDIA RTX 系列 GPU 和网络摄像头（任何网络摄像头都可以）。支持所有 RTX GPU，因此任何 RTX 20 系列、30 系列或（即将推出的）40 系列卡都可以，包括笔记本电脑 GPU。不支持 GTX GPU 或其他供应商的 GPU。目前的 Steam 调查显示，大约 30% 的用户拥有 RTX 卡，并且这一数字随着每一代新的 NVIDIA GPU 的推出而不断增加。
 
-If you are not sure if you have an RTX GPU, please follow [this guide](https://www.tomsguide.com/how-to/what-graphics-card-do-i-have) to find out. If your GPU name starts with "NVIDIA GeForce RTX", you have a supported GPU.
+如果你不确定自己是否拥有 RTX GPU，请按照 [本指南](https://www.tomsguide.com/how-to/what-graphics-card-do-i-have) 进行查找。如果你的 GPU 名称以“NVIDIA GeForce RTX”开头，则你拥有受支持的 GPU。
 
-## Does this work with glasses?
+## 戴眼镜也能用吗？
 
-I've tried it with glasses and the eye-tracking and wink-tracking seems to work fairly well. Of course, it depends on the webcam placement and lighting too.
+我戴着眼镜尝试过，眼球追踪和眨眼追踪似乎效果相当好。当然，这也取决于网络摄像头的放置和照明。
 
-## Is the normal webcam tracking (OpenSeeFace) still available?
+## 正常的网络摄像头跟踪 （OpenSeeFace） 是否仍然可用？
 
-Of course! It is available and will always stay available as the main webcam tracker. This is just another option you can try out.
+答案是肯定的！它是可用的，并将始终作为主要的网络摄像头跟踪器保持可用。这只是你可以尝试的另一种选择。
 
-## Can I use my existing models or do I need to change anything?
+## 我可以使用我现有的模型还是需要更改内容？
 
-Parameter ranges/setups will be as close to iOS tracking as I can get them, so all your existing models should work without any changes (except cheek-puff and tongue-tracking since they are not available with this tracker for now).
+参数范围/设置将尽可能接近 iOS 跟踪，因此你现有的所有模型都应该能够在没有任何更改的情况下工作（脸颊鼓起和舌头跟踪除外，因为它们目前不适用于此跟踪器）。
 
-## Should I buy an RTX GPU for this?
+## 我应该为此购买 RTX GPU 吗？
 
-Up to you. The current OpenSeeFace tracker is already really good, so if that works for you, there's no need to update your GPU for now (unless you were going to do it anyway).
+取决于你。当前的 OpenSeeFace 跟踪器已经非常好了，所以如果这对你有用，那么现在不需要更新你的 GPU（除非你无论如何都要这样做）。
 
-I would recommend waiting until the update is out and then check out the comparisons people will make. I think this new tracker is definitely a nice option to have available.
+我建议等到更新出来，然后看看其他人做的比较。我认为这个新的跟踪器绝对是一个不错的选择。
 
-Also, if you already use VTS iPhone tracking or VBridger and you're happy with it, there is probably not much of a reason to change your setup for now.
+此外，如果你已经使用 VTS iPhone 跟踪或 VBridger 并且你对它感到满意，那么现在可能没有太多理由更改你的设置。
 
 
