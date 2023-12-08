@@ -70,7 +70,7 @@
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
-与普通道具一样，Live2D 道具可以通过 **“切换挂件场景”**快捷键加载/卸载。
+与普通道具一样，Live2D 道具可以通过 **“切换挂件场景”** 快捷键加载/卸载。
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_items_action_hotkey_2.png]]
