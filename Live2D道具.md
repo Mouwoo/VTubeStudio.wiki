@@ -1,42 +1,42 @@
-**Note:** This page uses the words _"item"_, _"asset"_ and _"prop"_. They refer to the same thing. 
+**注意:** 本页面使用的 _"道具"_, _"挂件"_ 等词是指同一个东西。
 
-For information about items/assets/props in _VTube Studio_ in general, check out [this other page](https://github.com/Denchisoft/VTubeStudio/wiki/Item-System).
+有关 VTube Studio 中的道具，请查看 [这一页](https://github.com/Mouwoo/VTubeStudio/wiki/道具系统).
 
-## What are Live2D Items?
+## 什么是Live2D道具？
 
-In addition to [normal PNG, JPG and animated assets](https://github.com/Denchisoft/VTubeStudio/wiki/Item-System) (GIF, etc.), VTube Studio now supports adding Live2D-props into the scene. You can also attach them to your model. With this, you can create props that react to face-tracking, have physics and can even have their own hotkeys to trigger expressions and animations in the prop Live2D models.
+除了 [普通的PNG、JPG 和动画](https://github.com/Mouwoo/VTubeStudio/wiki/道具系统) (GIF等), VTube Studio 现在还支持将 Live2D 道具添加到场景中。你还可以将它们附加到你的模型上。有了这个，你可以创建对面部跟踪做出反应的道具，具有物理特性，甚至可以拥有自己的快捷键来触发道具 Live2D 模型中的表情和动画。
 
-You could for example have animated hats, guns that aim depending on your face angle and shoot when you click with your mouse or glasses that properly rotate with your head. Live2D props also support physics.
+例如，你可以拥有动态帽子、根据你的面部角度瞄准的枪，并在你点击鼠标时进行射击，或者可以跟随你的头部适当旋转的眼镜。 Live2D 道具也支持物理。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/pudding_head_gif.gif" />
 </p>
 
-When set up correctly, their physics setup will also react when they're attached to your model and your model moves them.
+如果设置正确，当它们连接到你的模型并且你的模型移动它们时，它们的物理设置也会做出反应。
 
-## How do I load/use Live2D Items?
+## 如何加载/使用 Live2D 道具？
 
-You load them like regular items. You can also filter the item list to only show Live2D items (see image below). Options like **"flip"** and **"item order"** are available for Live2D items as well.
+你可以像普通道具一样加载它们。你还可以过滤道具列表以仅显示 Live2D 道具（参见下图）。 **“翻转”**和 **“挂件顺序”**等选项也可用于 Live2D 道具。
 
-[Just like normal items](https://github.com/Denchisoft/VTubeStudio/wiki/Item-System), Live2D items are read from the "Items" folder. Any folder in the "Items" folder that contains a **valid VTube Studio model** will be considered a Live2D item, so you can copy any model you want in there and it show up in the items list.
+[就像普通道具一样](https://github.com/Mouwoo/VTubeStudio/wiki/道具系统), Live2D 道具是从“Items”文件夹中读取的。 “Items”文件夹中包含 **有效 VTube Studio 模型**的任何文件夹都将被视为 Live2D 道具，因此你可以在其中复制所需的任何模型，并将其显示在道具列表中。
 
-When you flip a Live2D item, its X/Z axes will be inverted. That way, items like animal ears can easily be loaded into the scene twice, with one of them flipped, and they will rotate correctly.
+当你翻转 Live2D 道具时，其 X/Z 轴将会反转。这样，像动物耳朵这样的道具可以在场景中加载两个，其中一个进行翻转，它们就可以正常使用。
 
-To flip an item that's been loaded into the scene already, you can **[CTRL] + Click** it. 
+要翻转已加载到场景中的道具，你可以 **[CTRL] + 单击**它。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_items_select.png]]
 
-## How can I configure/fine-tune my Live2D Items? For example, the head rotation range (X/Y-angle) doesn't fit my model. What do I do?
+## 如何配置/微调 Live2D 道具？例如，头部旋转范围（X/Y 角度）不适合我的模型。我该怎么办？
 
-Sometimes, items were made with models in mind that rotate more/less than your own model in the X/Y head direction. This can be important for assets like glasses.
+有时，在使用道具时会考虑模型，这些模型在 X/Y 头部方向上旋转的角度与你自己的模型有差距。这对于眼镜等道具可能很重要。
 
-This can easily be fixed by selecting the item you want to configure and pressing the **"Configure/Finetune Live2D Item"**. From there, you can set multipliers for the "ParamAngleX/Y/Z" Live2D output parameters the Live2D item model uses. You can also finetune the smoothing values used by the respective parameters of the Live2D item here.
+通过选择要配置的道具并点击 **“配置/微调Live2D道具”**，可以轻松解决这个问题。在此基础上，可设置Live2D道具模型使用的Live2D输出参数“ParamAngleX/Y/Z”的倍率。此外，还可以对Live2D道具的各个参数所使用的平滑度进行微调。
 
-The **"Return to default when not pinned"** option will make the item return the "ParamAngleX/Y/Z"  parameter values to their default when the item is not pinned. That way, you could for example prevent glasses from rotating/deforming when they're not actually pinned to your model. 
+“取消吸附后 **恢复至默认状态**”选项将使道具在未固定时将“ParamAngleX/Y/Z”参数值返回为其默认值。这样,你可以防止道具没有固定在模型上时旋转/变形。
 
-If you activate **"Use normal hotkey triggers"**, the normal key combinations set to trigger hotkeys in the item's VTS model can be used to actually trigger the hotkeys when the item is loaded.
+如果打开 **“使用正常快捷键触发”**，则在道具的 VTS 模型中设置为触发快捷键的普通组合键可用于在加载道具时实际触发快捷键。
 
-Finally, you can adjust the **"Dragging Physics"**. Dragging physics will push the physics inputs left/right when the item is being dragged or is moving because it is attached to the main model. 
+最后，你可以调整 **“模型拖动物理演算”**。拖动物理场将在拖动或移动道具时向左/向右推送物理场输入，因为它附属于主模型。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/configure_item_live2d.png]]
 
@@ -44,98 +44,98 @@ Finally, you can adjust the **"Dragging Physics"**. Dragging physics will push t
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
-Dragging physics can also be used for normal VTube Studio models. You can set that up in their physics settings tab.
+模型拖动物理演算也可以用于普通的 VTube Studio 模型。你可以在其物理设置选项卡中进行设置。
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
-## How do I trigger Hotkeys in my Live2D Items?
+## 如何触发 Live2D 道具中的快捷键？
 
-### Option A: _Using normal hotkeys_
+### 选项 A:  _使用普通快捷键_
 
-If you have activated **"Use normal hotkey triggers"** for the Live2D item, you can use the normal keyboard trigger keys set up in the VTube Studio model of the item to trigger them, as long as they are related to expressions or animations.
+如果Live2D道具激活了 **“使用正常快捷键触发”**，则可以使用在道具的VTube Studio模型中设置的普通键盘触发键来触发它们，只要它们与表情或动画相关即可。
 
-### Option B: _Using "Item Actions" set up in your main model_
+### 选项 B: _使用主模型中设置的“道具操作”_
 
-You can trigger hotkeys that have been set up in the Live2D item via hotkeys of your main model. Only hotkeys that meet the following requirements can be triggered this way:
+你可以通过主模型的快捷键触发Live2D道具中已设置的快捷键。只有满足以下要求的快捷键才能通过这种方式触发：
 
-1. Hotkey must be of type **"Expression"**, **"Remove Expressions"** or **"Animation (idle/normal)"**
-2. Hotkey must have a name set. The name cannot be empty.
+1. 快捷键动作必须是 **"切换按键表情"**, **"移除所有按键表情"** 或 **"更改待机动画"**
+2. 快捷键必须有一个名称，名称不能为空。
 
-You can set up a hotkey in your model of type **"Live2D Item Action"**:
+你可以在 **"Live2D挂件动作"** 的快捷键动作中设置快捷键:
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_items_action_hotkey_1.png]]
 
-When you set up a hotkey of that type, it will show you a list of all hotkeys in all your Live2D items. So when you trigger that hotkey, it will trigger the selected hotkey in the selected item (but only if it is loaded).
+当你设置该类型的快捷键时，它将显示所有 Live2D 道具中的所有快捷键的列表。因此，当你触发该快捷键时，它将触发所选道具中的所选快捷键（仅当它已加载时）。
 
-If you have multiple instances loaded of the same Live2D item, this will trigger the hotkey in all of them.
+如果你加载了同一个 Live2D 道具的多个实例，这将触发所有实例中的快捷键。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
-Like normal items, Live2D items can be loaded/unloaded via **"Item Scene" hotkeys**.
+与普通道具一样，Live2D 道具可以通过 **“切换挂件场景”**快捷键加载/卸载。
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_items_action_hotkey_2.png]]
 
-Alternatively, you can also select the options **"Hotkey 1/2/3/4 of last clicked Live2D Item"**. Using this hotkey lets you trigger the X-th (supported) hotkey in the last clicked loaded/clicked Live2D item.
+或者，你也可以选择 **“上次点击的Live2D挂件快捷键 1/2/3/4”**选项。使用此快捷键可让你触发上次单击的加载/单击的 Live2D 道具中的第 X 个（支持的）快捷键。
 
-## Can I change the color of some parts of the Live2D Items (for example skin color)?
+## 我可以更改 Live2D 道具某些部分的颜色（例如肤色）吗？
 
-**IMPORTANT:** Many artists do not want their art to be modified and it can be considered rude to do so. If you re-color parts of your model and you didn't draw it yourself, please make sure you have the permission of your artist.
+**重要提示:** 许多艺术家不希望他们的艺术作品被修改，这样做可能被认为是不礼貌的。如果你对模型的某些部分重新着色并且不是你自己绘制的，请确保你获得了美术师的许可。
 
-For some items, you may want to change the colors of certain parts. For example, you could change the skin color of assets that contain hands to match the skin color of your model. Other uses include re-coloring drinks, glasses and much more.
+对于某些道具，你可能想要更改某些部分的颜色。例如，你可以更改包含手的道具的肤色，以匹配模型的肤色。其他用途包括重新着色饮料、玻璃杯等等。
 
-To that, load the Live2D item you want to re-color using the **"Configure/Finetune Live2D Item"** button. After pressing **"Save"**, you will see this prompt:
+为此，使用 **“配置/微调 Live2D 道具”**按钮加载要重新着色的 Live2D 道具。按下 **“是”**后，你将看到以下提示：
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_item_recolor_yes_no.png]]
 
-From there, you can now configure a "multiply" and "screen" color per ArtMesh. When applying these settings, they will be saved into your model file so whenever you next load that item, it will have your color settings applied (including when you load the Live2D Item via Item Hotkeys).
+从那里，你现在可以为每个ArtMesh 配置“正片叠底”和“滤色(发光)”颜色。应用这些设置时，它们将被保存到你的模型文件中，因此每当你下次加载该道具时，它都会应用你的颜色设置（包括当你通过挂件快捷键加载 Live2D 道具时）。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
-Setting "Screen" and "Multiply" overlays via normal Live2D parameters (_Live2D Cubism 4.2_ and up) will no longer work for the ArtMeshes you re-color using this menu.
+通过普通 Live2D 参数 _(Live2D Cubism 4.2_ 及更高版本)设置“滤色(发光)”和“正片叠底”叠加将不再适用于使用此菜单重新着色的 ArtMesh。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_item_recolor.png]]
 
-You can also use **Hotkeys** to load these screen/multiply color presets for any model or Live2D item in the scene. To do that, prepare your model with the ArtMesh colors you want to register, then create a new hotkey of type **"ArtMesh Color Preset"**. Use the **"Record Settings"** button on the hotkey UI to record the current settings. This hotkey can then be used to load/unload that screen/multiply color preset.
+你还可以使用 **快捷键**为场景中的任何模型或 Live2D 道具加载这些滤色/多重颜色预设。为此，请使用要注册的 ArtMesh 颜色准备模型，然后创建 **“ArtMesh 颜色预设”**类型的新快捷键。使用快捷键 UI 上的 **“记住设置”**按钮记录当前设置。然后可以使用该快捷键加载/卸载该滤色(屏幕色)/正片叠底预设。
 
-You can also create a hotkey of that type with empty settings to create a hotkey that removes the currently loaded color preset for that model.
+你还可以使用空设置创建该类型的快捷键，以创建删除该模型当前加载的颜色预设的快捷键。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_item_recolor_hotkey.png]]
 
-## How do I make my own Live2D Items?
+## 如何制作自己的 Live2D 道具？
 
-Live2D items are essentially just normal VTube Studio models.
+Live2D 道具本质上只是普通的 VTube Studio 模型。
 
-First, load the VTube Studio model you want to set up as Live2D item. Then do all the normal setup that you would normally do for a VTube Studio model. When you're happy with how it looks, open the item  menu and select the **"Load current model as Live2D Item"** option.
+首先，加载要设置为 Live2D 道具的 VTube Studio 模型。然后执行你通常为 VTube Studio 模型执行的所有正常设置。当你对它的外观感到满意时，打开道具菜单并选择 **“将当前模型作为 Live2D 挂件载入”**选项。
 
-All this does is, it copies the currently loaded model's folder into the **"Items"** folder and loads it as Live2D item. You can then load another model and attach your new Live2D item to it. 
+所做的就是将当前加载的模型文件夹复制到 **“Items”** 文件夹中，并将其作为 Live2D 道具加载。然后，你可以加载另一个模型并将新的 Live2D 道具附加到它。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_items_select.png]]
 
-There are no limits to what a Live2D item can be, so you could even load fully modeled Live2D models or use this to load multiple instances of your main Live2D model. However, loading multiple big/complex models will definitely freeze the app for a couple seconds when loading and having many big models active in the scene may not work well unless you have a strong CPU.
+Live2D道具没有限制，因此你甚至可以加载有完整建模的Live2D模型，或者使用它来加载Live2D主模型的多个实例。但是，加载多个大型/复杂模型肯定会在加载时让应用程序卡住几秒钟，并且除非你拥有强大的 CPU，否则在场景中激活许多大型模型可能导致软件无法正常工作。
 
-Generally, it's recommended to only use simple Live2D models as Live2D items, such as glasses, drinks, ears, etc.
+一般情况下，建议只使用简单的Live2D模型作为Live2D道具，如眼镜、饮料、耳朵等。
 
-Specifically, it is recommended to not use Live2D texture map resolutions higher than 1024 or 2048 for your Live2D items to ensure a smooth experience.
+具体来说，建议不要使用Live2D道具分辨率高于1024或2048的Live2D纹理贴图，以确保流畅的体验。
 
-## I want to drag my Live2D Items but it's hard because I have to click exactly on the model
+## 我想拖动我的 Live2D 项目，但这很难，因为我必须精确单击模型
 
-This can happen for assets like glasses. You may want to drag them in the center, but there is no ArtMesh in the center of the glasses: the model is invisible there. Because of that, VTube Studio can only drag the model when you click on the lenses of the glasses.
+眼镜等道具可能会发生这种情况。你可能想将它们拖动到中心，但眼镜中心没有图形网格：模型在那里不可见。因此，VTube Studio 只能在单击眼镜镜片时拖动模型。
 
-A simple fix is to add a **"hitbox"** ArtMesh to the Live2D model. That's an ArtMesh which is invisible and only used for click detection.
+一个简单的修复方法是向 Live2D 模型添加 **“碰撞箱”**图形网格。这是一个不可见的图形网格，仅用于点击检测。
 
-To create one, choose _"Modeling"_ => _"ArtMesh"_ => _"Create ArtMesh for collision detection"_. You may then edit the created transparent ArtMesh into any shape you want. You can also create multiple **"hitbox"** ArtMeshes. Just make sure they are properly placed on the texture map when exporting the model from Live2D Cubism.
+要创建一个碰撞箱，请选择 _“建模”=>“图形网格”=>“创建触碰检测用途的图形网格”_ 。然后，你可以将创建的透明图形网格编辑为你想要的任何形状。你还可以创建多个 **“碰撞箱”** 图形网格。从 Live2D Cubism 导出模型时，只需确保它们正确放置在纹理贴图上即可。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/artmesh_coll_1.png]]
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/artmesh_coll_2.png]]
 
-## VTube Studio says my models are using too many masks. What do I do?
+## VTube Studio 提示模型使用了太多蒙版。我该怎么办？
 
-Live2D has certain limits for clipping masks. By default, 64 masks are allowed for all loaded models combined. This number can be increased by using the "Live2D Mask Config" in VTube Studio.
+Live2D对剪贴蒙版有一定的限制。默认情况下，所有加载的模型组合允许 64 个蒙版。这个数字可以通过使用VTube Studio中的“Live2D Mask Config”来增加。
 
-If you increase the number of masks, make sure the resolution per mask is high enough, otherwise some bigger masks may have blurred outlines. The setting **"256 masks with 512x512 pixels per mask"** is recommended.
+如果增加蒙版数量，请确保每个蒙版的分辨率足够高，否则一些较大的蒙版可能会使轮廓模糊。建议设置 **“256 个蒙版，每个蒙版为 512x512 像素”** 。
 
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/live2d_model_mask_config.png]]
