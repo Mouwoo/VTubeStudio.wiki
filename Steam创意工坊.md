@@ -1,100 +1,100 @@
-VTube Studio lets you upload and download content using the **Steam Workshop**.
+VTube Studio 允许你使用 **Steam 创意工坊** 上传和下载内容。
 
-Currently, you can upload models and [items](https://github.com/Denchisoft/VTubeStudio/wiki/Item-System) to the [Workshop](https://steamcommunity.com/app/1325860/workshop/).
+目前，你可以将模型和 [挂件](https://github.com/Mouwoo/VTubeStudio/wiki/道具系统) 上传到 [创意工坊](https://steamcommunity.com/app/1325860/workshop/) 。
 
-You can upload/download/browse Workshop content directly from within VTube Studio. You can also browse it on the Steam website: https://steamcommunity.com/app/1325860/workshop/
+你可以直接从 VTube Studio 中上传/下载/浏览创意工坊内容。你也可以在 Steam 网站上浏览它: https://steamcommunity.com/app/1325860/workshop/
 
-## Workshop Rules
+## 创意工坊规则
 
-You can share any content on the VTube Studio Steam Workshop as long as you follow these rules:
+只要你遵守以下规则，你就可以在 VTube Studio Steam 创意工坊上分享任何内容:
 
-* Do not share content that you are not allowed to share. Only share things you either made yourself or things that the creator explicitly allowed you to share.
-* Do not share copyrighted content.
-* Do not re-share any content you've downloaded from the Workshop.
-* Do not use misleading preview icons. Icons should not misrepresent the actual content.
-* Do not share any sexual content or content containing explicit nudity. If it can't be shown on Twitch, do not upload it to the Workshop.
+* 请勿分享不允许分享的内容。仅分享你自己制作的东西或创作者明确允许你分享的东西。
+* 请勿分享受版权保护的内容。
+* 请勿重新分享你从创意工坊下载的任何内容。
+* 请勿使用误导性的预览图标。图标不应歪曲实际内容。
+* 请勿分享任何色情内容或包含露骨裸露的内容。如果它无法在 Twitch 上显示，请不要将其上传到创意工坊。
 
-If your content breaks these rules, it may be banned from the Workshop.
+如果你的内容违反了这些规则，可能会被禁止使用创意工坊。
 
-## Sharing content
+## 共享内容
 
-Before you can share/download content, you have to agree to the **Steam Workshop Agreement**: https://steamcommunity.com/sharedfiles/workshoplegalagreement
+在分享/下载内容之前，你必须同意 **Steam 创意工坊协议** : https://steamcommunity.com/sharedfiles/workshoplegalagreement
 
-Once you've done that, make sure you have started VTube Studio through Steam and Steam is running and connected to the internet. Click the Steam icon in the main menu and select what you want to do.
+完成此操作后，请确保你已通过 Steam 启动了 VTube Studio，并且 Steam 正在运行并连接到互联网。单击主菜单中的 Steam 图标，然后选择你要执行的操作。
 
-If you want to share a model, **make sure that model is currently loaded**. If you want to share an item, **make sure that item is loaded** (only that item and no other item).
+如果要共享模型，请 **确保该模型当前已加载** 。如果要共享某个道具，请 **确保已加载该道具**（仅加载该道具，不加载其他道具）。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/workshop_vts_1.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/workshop_vts_1.png]]
 
-When sharing items, you can provide an artist. For models, you can provide a modeler and artist. They will both be shown when viewing the content in the Workshop search in VTube Studio.
+共享道具时，你可以提供画师信息。对于模型，你可以提供建模师和画师的信息。在 VTube Studio 的创意工坊搜索中查看内容时，它们都会显示。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/hint_top.png]]
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
-If you put a **valid Twitter URL** in the `Artist` and/or `Modeler` fields (like `https://twitter.com/YourName`), it will be shown as clickable Twitter link (like `@YourName`) to people browsing the Workshop in VTube Studio.
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_top.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
+如果你在 `Artist` 和/或 `Modeler` 字段中输入 **有效的 Twitter URL** (如 https://twitter.com/YourName )，它将显示为可点击的 Twitter 链接 (如 `@YourName` ) 供在 VTube Studio 中浏览创意工坊的人们使用。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/hint_bottom.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
 
-You also have to add an icon. The icon has to be a square and at least 200 pixels big in each dimension and under 1 MB in size. VTS auto-generates icons for items, but you can change the icon by clicking it and selecting a different file. For items, files in the **"WorkshopPreviews"** can be used and for models, files in the model folder can be used (PNG or JPG).
+你还必须添加一个图标。图标必须是正方形，至少有 200*200 像素，文件大小小于 1 MB。 VTS 会自动生成道具的图标，但你也可以通过单击图标并选择不同的文件来更改图标。对于道具，可以使用 **“WorkshopPreviews”** 中的文件，对于模型，可以使用模型文件夹中的文件（PNG 或 JPG）。
 
-If you want people to always credit you when they use your content, please indicate that by setting the switch accordingly. All of this data can be changed later by updating the Workshop content.
+如果你希望人们在使用你的内容时始终信任你，请通过相应地设置开关来表明这一点。所有这些数据都可以在以后通过更新创意工坊内容来更改。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/workshop_vts_2.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/workshop_vts_2.png]]
 
-Before the upload starts, you will see a list of files that will be uploaded. Please look through that list _carefully_ to make sure there's nothing in there that you don't want uploaded. VTube Studio will not upload any unrelated files that are not required for models/items to work (like .pdf and such).
+在上传开始之前，你将看到将要上传的文件列表。请 _仔细_ 查看该列表，以确保其中没有你不想上传的内容。VTube Studio 不会上传任何模型/道具工作不需要的不相关文件（如 .pdf 等）。
 
-If you have any model/art source files in there (like .cmo3 or .psd), VTube Studio will warn you before the upload and ask if you really want to share them.
+如果你有任何模型/美术源文件（如 .cmo3 或 .psd），VTube Studio 会在上传前警告你，并询问你是否真的想分享它们。
 
-After clicking "OK", the upload will start.
+单击“确定”后，将开始上传。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/workshop_vts_3.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/workshop_vts_3.png]]
 
-After the upload, it may take up to 5 minutes (usually takes around 2) for the content to be searchable in the Workshop within VTS. You can also add additional preview images to the Workshop content by opening the Steam Workshop page in a browser and adding them there. These additional preview images will also be visible from within VTube Studio.
+上传后，最多可能需要 5 分钟（通常需要大约 2 分钟）才能在 VTS 的创意工坊中搜索到内容。你还可以通过在浏览器中打开 Steam 创意工坊页面并添加它们，为创意工坊内容添加额外的预览图片。这些额外的预览图像也将在 VTube Studio 中可见。
 
-## Updating previously shared content
+## 更新以前共享的内容
 
-You can update all data of previously shared content, including metadata (artist, icon, etc.) and the actual files.
+你可以更新以前共享内容的所有数据，包括信息数据（画师、图标等）和实际文件。
 
-If you want to update the actual files, make sure you have the new files loaded when selecting the "Upload item/model" option. You will then have the option to add these new files on the upload screen.
+如果要更新实际文件，请确保在选择“上传道具/模型”选项时已加载新文件。然后，你可以选择在上传界面上添加这些新文件。
 
-## Downloading content
+## 下载内容
 
-You can use various filters and sorting methods when searching for items/models on the Workshop.
+在创意工坊中搜索道具/模型时，你可以使用各种过滤器和排序方法。
 
-Please be aware that anyone can upload content to the Workshop. Content that's not allowed (for example sexual content) will be removed, but that usually takes a while, so be careful when browsing the workshop and don't do it on stream.
+请注意，任何人都可以将内容上传到创意工坊。不允许的内容（例如色情内容）将被删除，但这通常需要一段时间，因此在浏览创意工坊时要小心，不要在直播中这样做。
 
-There is also the option to search only for "verified" workshop content. This content is uploaded by people who make high-quality VTuber assets and can be considered stream-safe.
+还可以选择仅搜索“已认证”的创意工坊内容。此内容由制作高质量 VTuber 素材的人上传，可以被视为适合直播。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/workshop_vts_4.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/workshop_vts_4.png]]
 
-The search results will then be shown in a list. You can upvote/downvote items directly from that list.
+搜索结果将显示在列表中。你可以直接从该列表中对道具进行点赞或点踩。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/workshop_vts_5.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/workshop_vts_5.png]]
 
-After downloading models and items, they will be saved into the normal "Live2DModels" and "Items" folders. VTube Studio will also automatically subscribe to content on the Steam Workshop when you download them to keep track of what you've downloaded. However, VTube Studio will never auto-update any downloaded content. If the uploader updates an item/model, you have to re-download them manually to get the updates.
+下载模型和道具后，它们将保存到正常的“Live2DModels”和“Items”文件夹中。当你下载 Steam 创意工坊上的内容时，VTube Studio 还会自动订阅这些内容，以跟踪你下载的内容。但是，VTube Studio 永远不会自动更新任何下载的内容。如果上传者更新了道具/模型，你必须手动重新下载它们才能获取更新。
 
-Downloaded content will follow a special naming pattern which identifies it as Workshop content and prevents items/models with the same name overwriting each other:
+下载的内容将遵循特殊的命名模式，将其标识为创意工坊内容并防止具有相同名称的道具/模型相互覆盖:
 
-* **Models**
-  * `<original-model-folder_name>`**\_workshop\_**`<workshop-id>`
-  * Example: If the original model folder was `my_model`, it will become `my_model_workshop_1234567`, the number at the end being its Workshop ID
-* **Items**
-  * **workshop\_**`<workshop-id>`**_**`<original-item-filename>`
-  * Example: If the original item file was `my_item.png`, it will become `workshop_7654321_my_item.png`, the number at the end being its Workshop ID
+* **模型**
+  * `<原模型文件名>`**\_workshop\_**`<创意工坊id>`
+  * 示例: 如果原模型文件名是 `my_model`, 它会变成 `my_model_workshop_1234567`, 末尾的数字是其创意工坊ID
+* **挂件**
+  * **workshop\_**`<创意工坊id>`**_**`<原挂件文件名>`
+  * 示例: 如果原挂件文件名是 `my_item.png`, 它会变成 `workshop_7654321_my_item.png`, 末尾的数字是其创意工坊ID
 
-## Downloading random items from the Workshop into the scene
+## 将创意工坊中的随机物品下载到场景中
 
-You can set up hotkeys for your model that download a randomly selected item from the Steam Workshop directly into the scene. It goes without saying that it's not recommended to do that live on Stream.
+你可以为模型设置快捷键，将 Steam 创意工坊中随机选择的挂件直接下载到场景中。当然，不建议在直播时使用。
 
-## Making sure you don't accidentally share models
+## 确保你不会意外共享模型
 
-Sharing models requires navigating through multiple menus and explicitly clicking **"yes, I want to share this model"** multiple times. It should be pretty much impossible to do it accidentally, but as an additional layer of security, there's a switch that you can turn on that will prevent your model from being shared (will show "sharing this model is restricted" when you try).
+共享模型需要浏览多个菜单，并多次显式单击 **“是，我想共享此模型”** 。这几乎是不可能的意外操作，但作为额外的安全保障，你可以打开一个开关来阻止你的模型被共享（当你尝试分享时将显示“该模型无法用于创意工坊分享”）。
 
-For new models, this is **ON by default**, meaning you have to turn it off first before you can share them.
+对于新模型，**默认处于开启状态** , 这意味着你必须先将其关闭，然后才能共享它们。
 
-**IMPORTANT: If you are a Live2D rigger, I would recommend making sure this is on for models you send to your clients just to be on the safe side.**
+**重要提示: 如果你是Live2D建模师，为了安全起见，我建议你确保你发送给客户的模型的“禁用创意工坊分享”是开启的。**
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/workshop_vts_6.png]]
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/workshop_vts_6.png]]
 
 
 

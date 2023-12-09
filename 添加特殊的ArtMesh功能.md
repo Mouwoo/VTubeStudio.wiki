@@ -1,40 +1,40 @@
-**Note:** ArtMeshes are parts of your model. They're basically the layers in the base PSD for your model. Some settings can be customized per ArtMesh for your model.
+**注意:** ArtMesh(图形网格)是模型的一部分。它们是模型的基础 PSD 中的图层。某些设置可以根据 ArtMesh 为你的模型进行自定义。
 
-## Customizing ArtMesh functionality for your Model
+## 为模型自定义 ArtMesh 功能
 
-You can add functionality to individual ArtMeshes in your model by first loading the model and then accessing the following menu.
+你可以通过先加载模型，然后访问以下菜单，为模型中的单个 ArtMeshs 添加功能。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/add_functionality_artmeshes_1.png|alt="Adding functionality to ArtMeshes"]]
 
-The following functionality can be customized/added per ArtMesh for Live2D models:
+对于Live2D模型，可以对ArtMesh自定义/添加以下功能：
 
-* Exclude items from pinning to the ArtMesh.
-* Select ArtMeshes that delete items from the scene when you drop them on there.
-* Customize how the [Display Light Overlay System](https://github.com/Denchisoft/VTubeStudio/wiki/Display-Light-Overlay) affects the ArtMesh.
-* Customize [multiply/screen color overlay](https://github.com/Denchisoft/VTubeStudio/wiki/Recoloring-Models-and-Items) for ArtMeshes.
+* 使ArtMeshes无法被挂件吸附
+* 使ArtMeshes删除吸附与它的挂件
+* 为ArtMeshes自定义 [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/显示光线叠加) 
+* 为ArtMeshes自定义 [正片叠底/滤色颜色](https://github.com/Mouwoo/VTubeStudio/wiki/重新着色模型和物品) 
 
-This will be described in a bit more detail in the following sections.
+接下来将进行详细介绍。
 
-### Exclude items from pinning to the ArtMesh
+### 使ArtMeshes无法被挂件吸附
 
-You can pin items (PNGs, GIFs, etc.) to your Live2D model, see "[[Item System]]". Sometimes, you may want to exclude parts of your model from this and make sure items can't pin to them. Usually that's ArtMeshes like blushes, semi-transparent or invisible overlays and so on. You can do so by turning them off in the list.
+可将道具（PNG、GIF等）固定到Live2D模型中，详见 "[[道具系统]]" 。 有时，你可能希望从中排除模型的某些部分，并确保道具无法固定到它们。通常是腮红、半透明或不可见的叠加层等ArtMeshes。你可以通过在列表中关闭它们来执行此操作。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/add_functionality_artmeshes_2.png|alt="Exclude ArtMeshes from item pinning"]]
 
-### Select ArtMeshes that delete items from the scene when you drop them on there
+### 使ArtMeshes删除吸附与它的挂件
 
-You can select ArtMeshes that delete any items that are dropped on them. You could for example use that for your mouth-related ArtMeshes to make your model "eat" items.
+你可以选择 ArtMesh，以删除拖放到其上的任何道具。例如，你可以将其用于与嘴巴相关的 ArtMeshes，让你的模型“吃掉”道具。
 
-### Customize how the Display Light Overlay System affects the ArtMesh
+### 为ArtMeshes自定义屏幕光源着色
 
-With the [Display Light Overlay System](https://github.com/Denchisoft/VTubeStudio/wiki/Display-Light-Overlay), you can overlay your model with the color from a game, video, etc.
+使用 [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/显示光线叠加) 系统, 你可以将模型与游戏、视频等中的颜色叠加在一起。
 
-You can customize how much this system affects parts of the model. Using this customization, you could for example make parts of your model (like the eyes) stand out more by making them "glow in the dark".
+你可以自定义此系统对模型各部分的影响程度。例如，使用此自定义，你可以通过使模型的某些部分（如眼睛）“在黑暗中发光”来使它们更加突出。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/add_functionality_artmeshes_3.png|alt="Customize Lighting Overlay System"]]
 
-### Customize multiply/screen color overlay for ArtMeshes
+### 为ArtMeshes自定义正片叠底/滤色颜色
 
-You can set a static multiply/screen color overlay for each ArtMesh and completely re-color your model that way, for example to change the hair or eye color.
+你可以为每个 ArtMesh 设置正片叠底/滤色颜色并以这种方式完全重新着色你的模型，例如更改头发或眼睛的颜色。
 
-Please only ever do this after getting permission to do so from your artist. For more info on how to use this and also how to load recoloring presets using hotkeys, see [this page](https://github.com/Denchisoft/VTubeStudio/wiki/Recoloring-Models-and-Items).
+请在获得你的画师的许可后再这样做。有关如何使用此功能以及如何使用快捷键加载重新着色预设的更多信息，请参阅 [这一页](https://github.com/Mouwoo/VTubeStudio/wiki/重新着色模型和物品) 。

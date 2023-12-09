@@ -1,83 +1,82 @@
-You can use VTube Studio on your iPhone/iPad to send blendshape tracking data to [VSeeFace](https://www.vseeface.icu/) running on your PC, taking advantage of the high-quality iPhone tracking for your 3D models. This functionality is included in iOS version of VTube Studio **completely for free**, so you don't have to buy the PRO version if you want to use this feature (any support is of course appreciated regardless).
+你可以在iPhone/iPad上使用VTube Studio将blendshape追踪数据传输到电脑端的[VSeeFace](https://www.vseeface.icu/)上，由此把iPhone的高质量追踪应用到你的3D模型上。该功能在VTube Studio的iOS版本中**完全免费**，所以你不必为使用它而购买专业版（当然，无论如何都十分感谢你的支持）。
 
-## What's VSeeFace?
+## VSeeFace是什么？
 
-VSeeFace is a free, highly configurable face and hand tracking VRM and [VSFAvatar](https://www.vseeface.icu/#vsfavatar) avatar puppeteering program for **3D Virtual YouTubers** (as opposed to Live2D) with a focus on robust tracking and high image quality, made by Emiliana ([@emiliana_vt](https://twitter.com/emiliana_vt)).
+VSeeFace是由Emiliana（[@emiliana_vt](https://twitter.com/emiliana_vt)）制作的集免费与高自由度于一身、支持面部与手部追踪VRM与[VSFAvatar](https://www.vseeface.icu/#vsfavatar)形象的、适用于**3D VTuber**（与Live2D相对应）的木偶程序。
 
-It mainly uses webcam tracking to control 3D VTuber avatars but has recently added support for high-quality iPhone tracking using various 3rd party apps, including VTube Studio.
+它主要使用网络摄像头追踪控制3D VTuber形象，但最近通过各类第三方应用，包括VTube Studio，增加了对高质量iPhone追踪的支持。
 
-You do not need VTube Studio on PC/Mac at all to use this feature. Your iPhone/iPad can directly connect to VSeeFace running on your PC over the local network (USB not supported).
+使用该功能完全无需PC/Mac端的VTube Studio。你的iPhone/iPad可以直接通过本地网络（不支持USB连接）连接到电脑端的VSeeFace。
 
-If you are a 3D VTuber and have an iPhone, definitely give VSeeFace a try!!
+如果你是一名有iPhone的3D VTuber，体验一下VSeeFace吧！！
 
-## How do I use VTube Studio to control my 3D model in VSeeFace?
+## 如何在VSeeFace中使用VTube Studio来控制3D模型？
 
-### Setting up VSeeFace
+### VSeeFace设置
 
-First, set up your 3D model like you normally would in VSeeFace. No special setup is required. All iOS blendshapes are supported when using VSeeFace with VTube Studio on your iPhone/iPad.
+首先，在VSeeFace中按通常流程设置你的3D模型，不需要额外添加设置。当你在iPhone/iPad上使用VTube Studio与VSeeFace联动时，它会完全支持iOS blendshapes。
 
-### Setting up VTube Studio
+### VTube Studio设置
 
-Next, [download](https://github.com/Denchisoft/VTubeStudio/wiki/Introduction-&-Requirements) and start VTube Studio on your iPhone/iPad. For a list of supported iOS devices, check the page "[Introduction & Requirements](https://github.com/Denchisoft/VTubeStudio/wiki/Introduction-&-Requirements)".
+接着，在iPhone/iPad上[下载](https://github.com/Elegetic/VTubeStudio/wiki/%E7%AE%80%E4%BB%8B-&-%E5%BF%85%E8%A6%81%E7%8E%AF%E5%A2%83)并启动VTube Studio。关于受支持的iOS设备列表，查详见“[简介&必要环境](https://github.com/Elegetic/VTubeStudio/wiki/%E7%AE%80%E4%BB%8B-&-%E5%BF%85%E8%A6%81%E7%8E%AF%E5%A2%83)”页面。
+在VTube Studio中，主菜单上有三个图标与VSeeFace相关。
 
-In VTube Studio, there are three icons in the main menu relevant for using the app with VSeeFace.
-
-* **[1]:** Camera preview. Will show your face with the tracking mask.
-  * **IMPORTANT: Click this at least once after installing VTube Studio on your iPhone/iPad, otherwise the tracking will not be initialized.**
-  * You can leave this open or closed while using VTube Studio with VSeeFace.
-* **[2]:** Quick-calibrate.
-  * Instantly calibrates without showing the camera preview.
-  * Will reset the current face position as "looking towards the camera".
-  * VTube Studio can also be used in landscape mode, but make sure to run calibrating once after rotating your iPhone/iPad into landscape.
-  * Calibration can also be triggered by having the camera preview open and clicking it.
-* **[3]:** Settings/Config.
-  * Only VSeeFace settings are relevant. They are on the first tab, all the way to the bottom.
+* **[1]:** 摄像头预览。将会显示带有面部遮罩的脸。
+  * **注意：请务必在安装iPhone/iPad后至少点按该图标一次，否则将无法初始化追踪。**
+  * 在使用VTube Studio与VSeeFace时，你可以自行选择开启或关闭该界面。
+* **[2]:** 快速校准
+  * 在不显示摄像头预览的情况下立即进行校准。
+  * 将会把当前面部位置重设为“平视镜头”。
+  * VTube Studio也可以在横屏下运行，但请务在旋转iPone/iPad至横屏后进行至少一次校准。
+  * 还可以通过打开相机预览并单击它来触发校准。
+* **[3]:** 设置。
+  * 还可以通过打开相机预览并单击它来触发校准。
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vseeface_setup_1.png|alt="VSeeFace Setup Part 1"|width=1024px]]
 
-To see the VSeeFace settings, open the settings from the main menu and scroll all the way to the bottom in the first config tab.
+要想查看VSeeFace设置，你需要在主菜单中打开设置栏并下拉到第一栏的最底部。
 
-You will see the following settings:
+设置界面如下：
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vseeface_setup_2.png|alt="VSeeFace Setup Part 2"|width=512px]]
 
-All you have to do here is turn on "Activate". VTube Studio is now ready to send blendshape data to VSeeFace. Once VSeeFace connects (and if you don't have the settings open), the screen will automatically dim to save energy. You can turn that off by deactivating "Streaming Mode" (scroll up a bit on the first settings tab, it's under "Stream to PC (WiFi)").
+你只需点击“启用”即可。VTube Studio现在可以将blendshape数据传输至VSeeFace了。一旦VSeeFace连接成功（若没有，则继续停留在设置界面），屏幕将自动调暗，进入节能状态。要关闭该状态，可以选择停用“直播模式”（在第一栏中稍微向上拉，它在“推流至电脑（WiFi）”下方）。
 
-**Important:** To find out the IP/port you need for VSeeFace, press the "Show IP list" button.
+**注意**：要想查看VSeeFace所需的IP/端口，请点按“显示IP列表”。
 
-### Connecting VSeeFace
+### 连接VSeeFace
 
-Go back to VSeeFace running on your PC. Open the "Settings" and select "General Settings". Scroll down to this part:
+回到电脑端运行中的VSeeFace。打开“设置”并选择“通用设置”。下拉到该部分：
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/vseeface_setup_3.png|alt="VSeeFace Setup Part 3"|width=1100px]]
 
-Select "VTube Studio" in the tracking app dropdown menu and put in the IP/port you got from VTube Studio (that's your iPhone's IP). You should use the IPv4 here. The port is currently always **21412**.
+在追踪软件的下拉菜单中选择“VTube Studio”，并输入你在VTube Studio中查看到的IP/端口（这是你的手机IP）。这里应该使用IPv4。目前端口保持 **21412** 不变。
 
-Make sure the checkboxes for receiving all the data are checked, so "Receive facial features" (blendshapes), "Receive head movement" and "Receive eye gaze". If you're already using blendshapes for eye gaze, you may not want to check the "Receive eye gaze" box.
+请确保勾选了接收所有数据，包含“接收面部特征”（blendshapes），“接收头部运动”与“接收眼睛注视”。如果你已经使用blendshapes捕捉眼部，则不必勾选“接收眼睛注视”。
 
-VSeeFace should now automatically connect to VTube Studio and the tracking should be active. If you leave the tracking "active" when quitting the VTube Studio app on your iPhone/iPad, it will automatically start back up the next time you start VTube Studio.
+VSeeFace现在应自动连接到VTube Studio并启用追踪。如果你在“启用”追踪时退出了iPhone/iPad端的VTube Studio，它会自动在下一次启动VTube Studio时重新启动。
 
-Finally, scroll back up and check/optimize all other settings, such as various tracking sensitivities, gaze strength, etc.
+最后，上拉检查/优化其他设置，如追踪敏感度、注视强度等。
 
-In VTube Studio, it's recommended to keep the camera preview off and leave the screen all the way dimmed down to save energy and make sure the iPhone/iPad doesn't get hot. You can/should also charge it while using it. There should be no excessive heating under normal circumstances, especially not with newer devices. Older devices like the iPhone X can get kind of warm, but should not get hot.
+在VTube Studio中，建议保持相机预览关闭，并调暗屏幕，以在节能的同时确保iPhone/iPad不会发热。你也可以/应该在使用时保持充电。设备在正常情况下应该不会过热，尤其是较新的设备。较旧的设备（如iPhone X）可能会温度偏高，但不应过热。
 
-## Troubleshooting (if iPhone/iPad can't connect)
+## 连接问题解决方案（iPhone/iPad无法连接）
 
-If VSeeFace and VTube Studio can't establish a connection, that's usually related to some kind of network issue. It could be one of the following:
+如果VSeeFace与VTube Studio无法建立连接，通常会与网络问题有关。可能是以下情况之一：
 
-* Firewall or antivirus-app/security-software blocking the connection. Add an exception for VSeeFace or disable them temporarily to see if that fixes the issue. Make sure to re-enable them afterwards.
-* Your PC and iPhone/iPad are not on the same WiFi/local network. If your router has multiple WiFi networks, try all of them.
-* The network is not set to "Private" on your PC. Make sure it is.
+* 防火墙或杀毒软件/安全软件阻挡了连接。为进行测试，请将VSeeFace添加为例外或者暂时关闭这些软件。请确保在测试后重新打开这些软件。
+* 你的电脑与iPhone/iPad不在同一WiFi/本地网络下。如果你的路由器有多个WiFi网络，请尝试所有网络。
+* 请确保电脑上的网络没被设置为“隐私”。
 
-All those issues and more are explained in detail on the page about [connection issues in VTube Studio](https://github.com/Denchisoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting). All of the issues listed on that page also apply to the VSeeFace connection.
+这些问题都在章节 [连接问题&解决方案](https://github.com/Mouwoo/VTubeStudio/wiki/连接问题&解决方案) 中有进一步解释。该页面上列举的所有问题也适用于VSeeFace连接。
 
-You can find more info and VSeeFace-specific troubleshooting steps on the VSeeFace website, https://www.vseeface.icu/
+你可以在VSeeFace官网上查阅更多针对于VSeeFace常见问题的信息。, https://www.vseeface.icu/
 
-## Where can I get help?
+## 可以在哪里得到帮助？
 
-If you need help with VTube Studio, check the [VTube Studio Discord](https://discord.gg/VTubeStudio).
+如果你需要VTube Studio的使用帮助，请到 [VTube Studio Discord](https://discord.gg/VTubeStudio) 询问。
 
-If you have any issues, questions or feedback for VSeeFace, please come to the **#vseeface** channel of [@Virtual_Deat](https://twitter.com/Virtual_Deat)’s Discord server: https://discord.gg/BjBgk7k
+如果你对于VSeeFace有任何疑问或建议，请至[@Virtual_Deat](https://twitter.com/Virtual_Deat) Discord的#**vseeface**频道：https://discord.gg/BjBgk7k
 
 
 

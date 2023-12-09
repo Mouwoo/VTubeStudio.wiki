@@ -1,26 +1,27 @@
 
-## What is this?
-You can connect your Twitch account to VTube Studio and trigger various things to happen in the app based on what happens in your Twitch channel.
+## 这是什么？
 
-This will not include functionality like triggering hotkeys, etc. but will be focused on fun, self-contained functionality you can play around with. For more practical Twitch-intagration, please check out the [VTube Studio plugins people have made for Twitch-integration](https://github.com/Denchisoft/VTubeStudio/wiki/Plugins).
+你可以将你的 Twitch 帐户连接到 VTube Studio，并根据你的 Twitch 频道中发生的情况触发应用程序中发生的各种事情。
 
-## How to use this?
+这将不包括触发快捷键等功能，但将专注于你可以玩的有趣、独立的功能。如需更实用的 Twitch 集成，请查看 [人们为 Twitch 集成制作的 VTube Studio 插件](https://github.com/Mouwoo/VTubeStudio/wiki/插件).
 
-On the first settings tab, scroll all the way down and click "Connect Account". This will open a browser and ask you to authorize VTube Studio. If that does not work, check if you have any anti-virus/firewall software running that might be blocking VTube Studio.
+## 如何使用？
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/twitch_connect_screen.png]]
+在第一个设置选项卡上，一直向下滚动并单击“连接帐户”。这将打开一个浏览器并要求你授权 VTube Studio。如果这不起作用，请检查你是否正在运行任何可能阻止 VTube Studio 的防病毒/防火墙软件。
 
-After you've authorized VTube Studio, your account should show up in the app with your profile picture. You can now connect/disconnect using the "Log in and activate" toggle.
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/twitch_connect_screen.png]]
 
-You can revoke authorization from VTube Studio in your Twitch settings at any time.
+授权 VTube Studio 后，你的帐户应该会显示在应用程序中并附有你的个人资料照片。你现在可以使用“登录并激活”开关连接/断开连接。
 
-## What can I do with this?
+你可以随时在 Twitch 设置中撤销 VTube Studio 的授权。
 
-For now, only one thing is supported (but more will be added): dropping emotes posted in your Twitch chat onto your model. You can activate that by clicking the "Config" button. Various cooldown settings can be set from there as well.
+## 可以用来做什么？
 
-This also supports **7TV**, **BTTV** and **FFZ** emotes.
+目前仅支持一件事（但将会添加更多内容）：将 Twitch 聊天中发布的表情拖放到模型上。你可以通过单击“配置”按钮来激活它。也可以从那里设置各种冷却时间设置。
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/twitch_emote_drop_ex_1.png]]
+还支持 **7TV** , **BTTV** 和 **FFZ** 表情。
+
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/twitch_emote_drop_ex_1.png]]
 
 
 

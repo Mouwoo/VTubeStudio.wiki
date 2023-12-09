@@ -48,7 +48,7 @@ VTS 手册
 * [[添加特殊的ArtMesh功能]]
 * [[道具场景和道具热键]]
 * [插件 (YouTube, Twitch等平台)](https://github.com/Mouwoo/VTubeStudio/wiki/插件)
-* [[VTube Studi模型文件]]
+* [[VTube Studio模型文件]]
 * [[在模型间复制配置]]
 * [[将数据传输至VSeeFace]]
 * [[Steam创意工坊]]
