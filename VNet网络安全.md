@@ -1,43 +1,40 @@
-> 已有的中文翻译版本：https://jiaoma.tw/2023/10/vnet-security/
+> 译注: 本篇内容使用 **呆呆翰 与 奏音** 进行翻译的[版本](https://jiaoma.tw/2023/10/vnet-security/) 。译者仅进行繁简转换及个别用词调整。
 
-# How safe is VNet?
-
-
-> ⚠️ If you're a security researcher and have found any vulnerabilities, please contact me at **support at DenchiSoft dot com**
+# VNet是否安全
 
 
-> ⚠️ This article is available in Chinese as well: https://jiaoma.tw/2023/10/vnet-security/  ❤️ Thanks to **dd-han** for the translation!!
-
-In general, if you don't trust the other collab participants you should not use this, as they could use specialized software to steal your shared model during collabs (only models/items you load). This is true for VNet and any other collab application that shares your models with other participants. People outside the collab cannot steal your model.
-
-**VNet is just one more tool you can use in your collabs.** In many cases, using video-sharing-based tools like [VDO.Ninja](https://vdo.ninja/), [Discord](https://discord.com/), [ping.gg](https://ping.gg/) or [MultiV](https://iv.gg/multiv/login) is the right choice.
-
-General information about what VNet is can be found on the page "[[Multiplayer]]".
-
-**Short version:**
-* People outside the collab will not be able to access your files. They would need to know the random secret file URLs. Even if they had that, all files are strongly encrypted.
-* The 4 collab participants could use specialized tools to extract/decrypt model and item files from memory while the collab is ongoing.
-* Your IP isn't leaked to the other participants.
-* Never use this with people you don't trust. Use video-based collab tools in that case.
-* I (developer) also do not have access to any of the encryption keys so I can't decrypt any files shared during collabs. I also cannot see who is currently in a collab or any Steam IDs.
+> ⚠️ 如果您是安全研究人员并发现任何漏洞，请通过 **DenchiSoft.com 的支持** 与开发者联系
 
 
-**More detailed version:**
-* A host has to create a collab session. The host has to manually add up to 3 participants to the session (4 participants can be in a session), selected from their Steam friends. The host also has to set a secure session password.
-* When you join a session and are not on the guest list or have the wrong password, your connection will be rejected. That means that even people who have the password cannot join without being invited by the host.
-* No new participants can be added to the guest list while the session is ongoing.
-* All connections are established using and routed through Steam's relay servers, so all participants are fully authenticated using their Steam IDs and communication is always end-to-end encrypted during a session. 
-* When you join a session with the correct password and you are on the guest list, you will be presented with a list of all other invited participants and can choose whether or not you want to actually enter the session.
-* If you choose to join the session, any items/models you load will be uploaded to the VNet servers. Before the upload, they are encrypted with a 256 bit AES key. The file name for the upload will also be randomized (random 32 byte hex string)
-* The encryption key and random file name are then distributed to all connected session participants. The key and file name are never shown or stored by VTS so you cannot accidentally reveal anything on stream.
-* The other participants will download all shared files and decrypt/load them automatically. The files (including Live2D models) will be loaded entirely from memory and are never stored on the other participants' PCs.
-* When the host closes the session, all files that were shared during the session are deleted from the VNet servers.
-* If for some reason the host's VTube Studio crashes, it won't be able to delete the files anymore since the random filenames are never stored locally. Any files left on the VNet servers will automatically be wiped after 48 hours (max. session time).
+就实际使用情况而言，协作者其实能够在包含 VNet 在内的所有基于分享模型技术的协作应用程序下查看、甚至使用专门的软体窃取您的模型（仅限载入的模型及物品），因此若您无法信任协作者时，请勿使用此工具（协作者以外的人则没有办法取得您的模型）。
+
+**VNet 只是其中一种协作工具** , 在多数的情況下，使用基于分享影像技术的工具 (例如 [VDO.Ninja](https://vdo.ninja/), [Discord](https://discord.com/), [ping.gg](https://ping.gg/) 或是 [MultiV](https://iv.gg/multiv/login) )会是较为常见且安全的选项。
+
+VNet 常见信息可以参考 "[多人联机](https://github.com/Mouwoo/VTubeStudio/wiki/多人联机)" 页面。
+
+**概述**
+* 协作者以外的人无法存取您的档案，他们需要知道随机的秘密档案连结才能存取。即便知道了，所有档案也已经过强加密处理。
+* 四位协作者（包含一位主持与三位来宾）可以在协作期间使用专门的工具来抽出、解密模型及物品的档案。
+* 您的 IP 不会被泄露给其他协作者。
+* 永远不要跟您不信任的人使用此工具协作，如需与不信任的人协作，请使用影像分享的工具。
+* 开发者也没有办法取得任何加密金钥，所以也没有办法在协作期间解密任何档案。同时开发者也看不到是谁在进行协作或是任何的 Steam ID。
+
+**了解更多**
+* 主持人需先开设一个协作工作阶段，并手动从 Steam 好友中加入最多三位来宾进入工作阶段（包含主持人，一个工作阶段最多四位协作者），此外主持人必须为工作阶段设定一个安全的密码。
+* 当您加入未被邀请的工作阶段或是输入了错误的密码，您的连线将会被拒绝。这代表您就算有密码也不能加入未被主持人邀请的工作阶段。
+* 工作阶段开始后就不能再加入新的来宾至协力者列表。
+* 因为所有的连线都建立于 Steam 的中继服务器，因此所有的协力者会透过 Steam ID 来验证身份，并且工作阶段中的通讯永远都是点对点加密（又称端对端加密、全程加密、End-to-end encryption）的。
+* 当您使用正确的密码加入受邀的工作阶段后，您将与其他受邀者将会显示在列表上，并可以决定是否实际加入工作阶段。
+* 如果您决定加入工作阶段，任何载入的模型与物品都将被上传到 VNet 的服务器。上传前会以 256 位的 AES 金钥加密内容，上传档案的档名也会被随机化（随机的 32 位 16 进制字符串）。
+* 加密金钥与随机产生的档名会被分发到所有工作阶段的参与者，加密金钥与档名永远不会显示或储存在 VTS 上，因此不会有意外在直播上曝光的风险。
+* 其余的参与者会下载已经分享的档案并自动解密、载入。这些档案（包含 Live2D 模型）完全只会从内存读取，而且永远不会被储存在其他参与者的电脑上。
+* 当主持人结束工作阶段时，所有在工作阶段中分享的档案会从 VNet 的服务器上删除。
+* 如果因为某些原因导致主持人的 VTube Studio 程序没有正常的结束（例如：死机），将造成储存在内存的随机档名遗失，导致 VNet 服务器上的档案无法随着工作阶段结束删除。所有被暂存在 VNet 服务器上的档案将会在 48 小时（工作阶段的上限时间）后自动被清除。
 
 
-**Super detailed version:**
+**完整流程图与技术说明**
 
-Link: ["VNet Sequence Diagram and Security Details"](https://DenchiSoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)
+链接: ["VNet Sequence Diagram and Security Details"](https://DenchiSoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)
 
 
 
