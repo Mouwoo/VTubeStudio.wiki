@@ -53,7 +53,7 @@ VTube Studio使用你的本地网络（TCP/UDP）从手机向PC或Mac发送面�
 向电脑推流时，你不必在手机上也打开模型。事实上，出于性能方面的考虑，更建议不启用模型。在使用“推流模式”时，连接电脑后，手机上加载的所有模型都会被自动移除。
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/hint_bottom.png]]
 
-## Alternative to WiFi: Streaming per USB from iOS to PC/Mac
+## WiFi的替代品：通过USB向iOS或PC / Mac推流
 
 若你使用iPhone/iPad进行追踪，你也可以使用USB有线连接来实时传输面部追踪数据。这比WiFi传输更为稳定，同时也是一个经过测试的新功能。目前，这是更为推荐的传输面部追踪数据的方式。
 
