@@ -10,7 +10,7 @@
 
 * 使ArtMeshes无法被挂件吸附
 * 使ArtMeshes删除吸附与它的挂件
-* 为ArtMeshes自定义 [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/显示光线叠加) 
+* 为ArtMeshes自定义 [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/屏幕光源着色) 
 * 为ArtMeshes自定义 [正片叠底/滤色颜色](https://github.com/Mouwoo/VTubeStudio/wiki/重新着色模型和物品) 
 
 接下来将进行详细介绍。
@@ -27,7 +27,7 @@
 
 ### 为ArtMeshes自定义屏幕光源着色
 
-使用 [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/显示光线叠加) 系统, 你可以将模型与游戏、视频等中的颜色叠加在一起。
+使用 [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/屏幕光源着色) 系统, 你可以将模型与游戏、视频等中的颜色叠加在一起。
 
 你可以自定义此系统对模型各部分的影响程度。例如，使用此自定义，你可以通过使模型的某些部分（如眼睛）“在黑暗中发光”来使它们更加突出。
 

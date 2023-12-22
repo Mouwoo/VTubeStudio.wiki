@@ -169,7 +169,7 @@ VTube Studio 的网络摄像头版本还支持手部捕捉。手部捕捉参数�
 * **截图**
   * 用先前的截图设置进行截图。
 * **屏幕光源着色**
-  * 将 Live2D 模型光源叠加设置为此快捷键中记录的预设。仅适用于 Windows 和 macOS。参阅 ["显示光线叠加"](https://github.com/Mouwoo/VTubeStudio/wiki/显示光线叠加)。
+  * 将 Live2D 模型光源着色设置为此快捷键中记录的预设。仅适用于 Windows 和 macOS。参阅 ["屏幕光源着色"](https://github.com/Mouwoo/VTubeStudio/wiki/屏幕光源着色)。
 * **从场景中移除所有挂件**
   * 从场景中移除所有挂件。你还可以在此处指定“挂件场景组”，以便使仅该组被停用。参阅 ["道具场景和道具快捷键"](https://github.com/Mouwoo/VTubeStudio/wiki/道具场景和道具快捷键)。
 * **切换挂件场景**
