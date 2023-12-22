@@ -29,7 +29,7 @@
 
 VTube Studio 支持基于音频的口型同步。这个功能可以取代摄像头而使用麦克风录制的音频进行嘴部跟踪。
 
-现在可在 Windows、macOS、Android 和 iOS 上使用。欲了解更多信息，请参阅 "[[唇型同步]]"。
+现在可在 Windows、macOS、Android 和 iOS 上使用。欲了解更多信息，请参阅 "[[音频口型同步]]"。
 
 ## 摄像机设置(iPhone/Android)
 
