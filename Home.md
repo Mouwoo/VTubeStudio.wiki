@@ -14,4 +14,3 @@ https://github.com/Elegetic/VTubeStudio/wiki
 
 [[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/screenshots/screenshots_all.png|alt="Screenshots"]]](https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/screenshots/screenshots_all.png)
 
-

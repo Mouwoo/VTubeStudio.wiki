@@ -2,8 +2,8 @@
 
 VTS 手册
 =====================
-- [[Home]]
-- [[插件]]
+- [主页](https://github.com/Mouwoo/VTubeStudio/wiki/Home)
+- [插件](https://github.com/Mouwoo/VTubeStudio/wiki/Plugins)
 
 ### [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 帮助 
 - [Discord](https://discord.gg/VTubeStudio)
@@ -12,53 +12,54 @@ VTS 手册
 - [邮箱](mailto:denchi@Denchisoft.com)
 
 ### [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 文档
-* [[简介&必要环境]]
-* [[已知的问题]]
-* [哪里可以获得模型？](https://github.com/Mouwoo/VTubeStudio/wiki/关于模型)
-* [[Android vs. iPhone vs. 网络摄像头]]
-* [[入门指南]]
-* [[载入自定义模型]]
-* [[载入自定义背景]]
-* [[VTube Studio设置]]
-* [[屏幕光源着色]]
-* [[视觉特效]]
-* [[Spout2背景]]
-* [[VTS模型设置]]
-* [[按键表情]]
-* [[动画]]
-* [[动画、表情、面部追踪、物理等之间的交互]]
-* [向Mac/PC推流](https://github.com/Mouwoo/VTubeStudio/wiki/向Mac或PC推流)
-* [使用OBS录制/串流](https://github.com/Mouwoo/VTubeStudio/wiki/关于OBS)
-* [[不通过Steam启动应用]]
-* [[以管理员身份启动]]
-* [[恢复旧的VTS版本]]
-* [[NVIDIA Broadcast面部捕捉]]
-* [[Google Mediapipe面部捕捉]]
-* [[Tobii 眼球捕捉]]
-* [[手部捕捉]]
-* [[音频口型同步]]
-* [[使用单个网络摄像头或iPhone Android设备控制多个模型]]
-* [[连接问题&解决方案]]
-* [[截图与分享]]
-* [[道具系统]]
-* [[Live2D道具]]
-* [[重新着色模型和物品]]
-* [[录制动画]]
-* [[多人联机]]
-* [[VNet网络安全]]
-* [[Twitch互动]]
-* [[添加特殊的ArtMesh功能]]
-* [[道具场景和道具热键]]
-* [插件 (YouTube, Twitch等平台)](https://github.com/Mouwoo/VTubeStudio/wiki/插件)
-* [[VTube Studio模型文件]]
-* [[在模型间复制配置]]
-* [[将数据传输至VSeeFace]]
-* [[Steam创意工坊]]
-* [[如何解决延迟问题]]
-* [[如何解决网络摄像头问题]]
-* [[常见问题]]
-* [[隐私政策、许可与更多条款]]
+* [简介&必要环境](https://github.com/Mouwoo/VTubeStudio/wiki/Introduction-&-Requirements)
+* [已知的问题](https://github.com/Mouwoo/VTubeStudio/wiki/Known-Issues)
+* [哪里可以获得模型？](https://github.com/Mouwoo/VTubeStudio/wiki/Models)
+* [Android vs. iPhone vs. 网络摄像头](https://github.com/Mouwoo/VTubeStudio/wiki/Android-vs.-iPhone-vs.-Webcam)
+* [入门指南](https://github.com/Mouwoo/VTubeStudio/wiki/Getting-Started)
+* [载入自定义模型](https://github.com/Mouwoo/VTubeStudio/wiki/Loading-your-own-Models)
+* [载入自定义背景](https://github.com/Mouwoo/VTubeStudio/wiki/Loading-your-own-Backgrounds)
+* [VTube Studio设置](https://github.com/Mouwoo/VTubeStudio/wiki/VTube-Studio-Settings)
+* [屏幕光源着色](https://github.com/Mouwoo/VTubeStudio/wiki/Display-Light-Overlay)
+* [视觉特效](https://github.com/Mouwoo/VTubeStudio/wiki/Visual-Effects)
+* [Spout2背景](https://github.com/Mouwoo/VTubeStudio/wiki/Spout2-Background)
+* [VTS模型设置](https://github.com/Mouwoo/VTubeStudio/wiki/VTS-Model-Settings)
+* [按键表情](https://github.com/Mouwoo/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
+* [动画](https://github.com/Mouwoo/VTubeStudio/wiki/Animations)
+* [动画、表情、面部追踪、物理等之间的交互](https://github.com/Mouwoo/VTubeStudio/wiki/Interaction-between-Animations,-Tracking,-Physics,-etc.)
+* [向Mac/PC推流](https://github.com/Mouwoo/VTubeStudio/wiki/Streaming-to-Mac-PC)
+* [使用OBS录制/串流](https://github.com/Mouwoo/VTubeStudio/wiki/Recording-Streaming-with-OBS)
+* [不通过Steam启动应用](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-without-Steam)
+* [以管理员身份启动](https://github.com/Mouwoo/VTubeStudio/wiki/Starting-as-Admin)
+* [恢复旧的VTS版本](https://github.com/Mouwoo/VTubeStudio/wiki/Restore-old-VTS-Versions)
+* [NVIDIA Broadcast面部捕捉](https://github.com/Mouwoo/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
+* [Google Mediapipe面部捕捉](https://github.com/Mouwoo/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
+* [Tobii 眼球捕捉](https://github.com/Mouwoo/VTubeStudio/wiki/Tobii-Eye-Tracker)
+* [手部捕捉](https://github.com/Mouwoo/VTubeStudio/wiki/Hand-Tracking)
+* [音频口型同步](https://github.com/Mouwoo/VTubeStudio/wiki/Lipsync)
+* [使用单个网络摄像头或iPhone Android设备控制多个模型](https://github.com/Mouwoo/VTubeStudio/wiki/Controlling-multiple-models-with-one-Webcam-or-iPhone-Android-device)
+* [连接问题&解决方案](https://github.com/Mouwoo/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
+* [截图与分享](https://github.com/Mouwoo/VTubeStudio/wiki/Taking-Sharing-Screenshots)
+* [挂件系统](https://github.com/Mouwoo/VTubeStudio/wiki/Item-System)
+* [Live2D挂件](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Items)
+* [重新着色模型和物品](https://github.com/Mouwoo/VTubeStudio/wiki/Recoloring-Models-and-Items)
+* [录制动画](https://github.com/Mouwoo/VTubeStudio/wiki/Record-Animations)
+* [多人联机](https://github.com/Mouwoo/VTubeStudio/wiki/Multiplayer)
+* [VNet网络安全](https://github.com/Mouwoo/VTubeStudio/wiki/VNet-Security)
+* [Twitch互动](https://github.com/Mouwoo/VTubeStudio/wiki/Twitch-Interaction)
+* [添加特殊的ArtMesh功能](https://github.com/Mouwoo/VTubeStudio/wiki/Add-Special-ArtMesh-Functionality)
+* [挂件场景和挂件热键](https://github.com/Mouwoo/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
+* [插件 (YouTube, Twitch等平台)](https://github.com/Mouwoo/VTubeStudio/wiki/Plugins)
+* [VTube Studio模型文件](https://github.com/Mouwoo/VTubeStudio/wiki/VTube-Studio-Model-File)
+* [在模型间复制配置](https://github.com/Mouwoo/VTubeStudio/wiki/Copy-config-between-models)
+* [将数据传输至VSeeFace](https://github.com/Mouwoo/VTubeStudio/wiki/Sending-data-to-VSeeFace)
+* [Steam创意工坊](https://github.com/Mouwoo/VTubeStudio/wiki/Workshop)
+* [如何解决延迟问题](https://github.com/Mouwoo/VTubeStudio/wiki/Lag-Troubleshooting)
+* [如何解决网络摄像头问题](https://github.com/Mouwoo/VTubeStudio/wiki/Webcam-Troubleshooting)
+* [常见问题](https://github.com/Mouwoo/VTubeStudio/wiki/FAQ)
+* [隐私政策、许可与更多条款](https://github.com/Mouwoo/VTubeStudio/wiki/Privacy-Policy,-Licensing-and-Further-Terms)
 
 <br/>
 
 [[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/akari_fly_all_sequence_small.png|alt="Do not click!!"]]](https://github.com/Mouwoo/VTubeStudio/wiki/_Secret-Page)
+

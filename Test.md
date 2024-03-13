@@ -63,12 +63,12 @@ test
 
 
 ---
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
 It works with almost all markdown flavours (the below blank line matters).
 
 ---
 
-[[https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/info/device_difference_table.png|alt="Tracking device differences"]]
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/info/device_difference_table.png|alt="Tracking device differences"]]
 
 <table class="pure-table">
     <thead>
@@ -109,11 +109,11 @@ It works with almost all markdown flavours (the below blank line matters).
 
 # test 2
 
- ![Test](https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/voice_lipsync.jpg)
+ ![Test](https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/voice_lipsync.jpg)
 
- ![Test](https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/vts_basic_setup_detail_small.png)
+ ![Test](https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vts_basic_setup_detail_small.png)
 
 
- ![Test](https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/test.png)
+ ![Test](https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/test.png)
 
-<img src="https://raw.githubusercontent.com/wiki/Denchisoft/VTubeStudio/img/test.png" align="left" height="348" width="348" >
+<img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/test.png" align="left" height="348" width="348" >
