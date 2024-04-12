@@ -56,6 +56,7 @@ VTS 手册
 * [Steam创意工坊](https://github.com/Mouwoo/VTubeStudio/wiki/Workshop)
 * [如何解决延迟问题](https://github.com/Mouwoo/VTubeStudio/wiki/Lag-Troubleshooting)
 * [如何解决网络摄像头问题](https://github.com/Mouwoo/VTubeStudio/wiki/Webcam-Troubleshooting)
+* ["Live2D Cubism Editor 交互"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Cubism-Editor-Communication)
 * [常见问题](https://github.com/Mouwoo/VTubeStudio/wiki/FAQ)
 * [隐私政策、许可与更多条款](https://github.com/Mouwoo/VTubeStudio/wiki/Privacy-Policy,-Licensing-and-Further-Terms)
 

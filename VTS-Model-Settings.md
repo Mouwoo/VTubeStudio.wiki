@@ -70,6 +70,7 @@ VTube Studio曾忽略了Live2D物理设置的“有效性”，这在近期更�
 
 VTube Studio目前支持以下输入参数，可以将它们映射到输出的Live2D参数上。仅iOS支持的参数在应用中也有相应标记。
 
+
 | 参数名 | 释义                 | iOS  | Android | 网络摄像头 | [NVIDIA网络摄像头](https://github.com/Mouwoo/VTubeStudio/wiki/NVIDIA-Webcam-Tracker) | [Mediapipe网络摄像头](https://github.com/Mouwoo/VTubeStudio/wiki/Mediapipe-Webcam-Tracker) |
 | --------------- | -------------------------- | ---- | ------- | ------- | ------- | ------- |
 | **FacePositionX**  | 面部水平位置 | ✔️  | ✔️      |    ✔️ |✔️ | ✔️|
@@ -162,6 +163,7 @@ VTube Studio 的网络摄像头版本还支持手部捕捉。手部捕捉参数�
   * 将当前背景改为你在快捷键中选择的背景。
 * **重新载入麦克风**
   * 重新加载当前用于唇音同步的麦克风。
+  * 此外，这个快捷键可以开启或关闭麦克风。
 * **校准摄像头**
   * 启动摄像头校准。
 * **切换VTS模型**
@@ -182,6 +184,13 @@ VTube Studio 的网络摄像头版本还支持手部捕捉。手部捕捉参数�
   * 加载模型的屏幕/多重颜色预设。也适用于 Live2D 项目。有关详细信息，请参阅 ["Live2D挂件"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Items)。
 * **虚拟摄像头 开/关**
   * 仅适用于 Windows/MacOS。打开/关闭选定的虚拟摄像头。虚拟摄像头可以是 WiFi/USB（连接的智能手机）或网络摄像头。
+* **Twitch功能 开/关**
+  * 仅用于Windows/MacOS，开启或关闭选定的Twitch功能。
+* **加载视觉特效预设**
+  * 仅适用于Windows/MacOS。加载 ["视觉特效"](https://github.com/Mouwoo/VTubeStudio/wiki/Visual-Effects) 预设。
+* **Live2D Editor API 参数同步 开/关**
+  * 仅适用于Windows/MacOS。打开/关闭Live2D Editor API参数同步。有关详细信息，请参阅 ["Live2D Cubism Editor 交互"](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Cubism-Editor-Communication) 。
+
 
 对于动画和表情，你可以用额外设置来自定义淡出时间和播放形式。例如，你可以在固定秒数或松开按键后停止动画/表情。
 
