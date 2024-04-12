@@ -38,7 +38,7 @@ VTube Studio会在每一帧时将所有参数值发送到Live2D Cubism Editor中
 
 如果你的模型出现这种情况，建议仅在打开Live2D Cubism中的物理模拟窗口时使用参数同步功能，因为物理窗口运行通常比较平稳。
 
-要确保VTube Studio仅在开启物理模拟窗口时发送参数数据，请打开 `"Physics window only"` 。
+要确保VTube Studio仅在开启物理模拟窗口时发送参数数据，请打开 `"仅物理窗口"` 。
 
 
 
