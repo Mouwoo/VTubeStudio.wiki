@@ -42,6 +42,8 @@ VTS 手册
 * [截图与分享](https://github.com/Mouwoo/VTubeStudio/wiki/Taking-Sharing-Screenshots)
 * [挂件系统](https://github.com/Mouwoo/VTubeStudio/wiki/Item-System)
 * [Live2D挂件](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Items)
+* [Web挂件](https://github.com/Mouwoo/VTubeStudio/wiki/Web-Items)
+* [Web挂件插件](https://github.com/Mouwoo/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
 * [重新着色模型和物品](https://github.com/Mouwoo/VTubeStudio/wiki/Recoloring-Models-and-Items)
 * [录制动画](https://github.com/Mouwoo/VTubeStudio/wiki/Record-Animations)
 * [多人联机](https://github.com/Mouwoo/VTubeStudio/wiki/Multiplayer)
