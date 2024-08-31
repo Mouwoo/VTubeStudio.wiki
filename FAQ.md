@@ -239,6 +239,14 @@ MacOS上的网络摄像头追踪是试验性的，你的设备可能根本无法
 
 [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/aniso_filter_on.png]]
 
+## VTube Studio 一段时间后不断随机崩溃
+
+这表明你的电脑存在硬件问题，通常与 内存、CPU 或主板有关。
+
+如果你检查 Windows 事件查看器，你可能会看到崩溃原因处显示 `error 0xc0000005` 。
+
+在某些情况下，可以通过修改 BIOS 设置来解决此问题。相关详细信息请查看 [此页面](https://github.com/Mouwoo/VTubeStudio/wiki/VTS-Crash-Issue-0xC0000005).
+
 ## VTube Studio会存储/记录个人信息吗？
 
 **不会。**

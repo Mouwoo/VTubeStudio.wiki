@@ -28,6 +28,18 @@
 
 `git` 将帮助我们下载 `OpenSeeFace` 。同样，包名称可能不同。你可能已经安装了一些软件包。
 
+
+_注意:_ Ubuntu 24.04 设置 python 环境的等效命令是:
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt-get install python3.9-distutils
+python3.9 -m pip install tomli
+virtualenv -p python3.9 env
+```
+
+
+
 ## 下载/安装 OpenSeeFace
 
 `$ git clone https://github.com/emilianavt/OpenSeeFace`
@@ -63,7 +75,7 @@
 
 请确保在编辑/添加它们后进行保存。现在，Vtube Studio将监听Facetracker的正确IP和端口。
 
-这就是奇迹发生的地方！返回到您的终端并输入:
+这就是奇迹发生的地方！返回到你的终端并输入:
 
 `$ python facetracker.py  -W 1280 -H 720 --discard-after 0 --scan-every 0 --no-3d-adapt 1 --max-feature-updates 900 -c 0`
 
