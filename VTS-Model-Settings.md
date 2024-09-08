@@ -108,7 +108,7 @@ VTube Studio目前支持以下输入参数，可以将它们映射到输出的Li
 | **FaceAngry** | 检测怒颜<br/>（试验性功能，不推荐） | ✔️ | ❌ | ❌  |❌  |❌  |
 
 
-VTube Studio 的网络摄像头版本还支持手部捕捉。手部捕捉参数列表可以在这里找到: https://github.com/Mouwoo/VTubeStudio/wiki/手部捕捉
+VTube Studio 的网络摄像头版本还支持手部捕捉。手部捕捉参数列表可以在这里找到: https://github.com/Mouwoo/VTubeStudio/wiki/Hand-Tracking
 
 ## 快捷键设置与类型
 
