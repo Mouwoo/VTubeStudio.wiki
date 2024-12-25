@@ -72,7 +72,18 @@ NVIDIA G-Sync 可能会导致问题，尤其是在多显示器设置上。 [尝�
 
 ## 修复 GPU 驱动程序中的 FPS
 
-由于某些原因，有时 VTube Studio 中设置的 FPS 值会被忽略，导致其运行不受限。你可以在 GPU 驱动程序中设置固定的 FPS 值。如果你有 NVIDIA GPU，请右键单击桌面，然后单击菜单中的 `Nvidia Control Panel` 。你可以在那里为应用程序设置固定的 FPS 限制（请使用搜索引擎了解如何操作）。
+由于某些原因，有时 VTube Studio 中设置的 FPS 值会被忽略，导致其运行不受限。你可以在 GPU 驱动程序中设置固定的 FPS 值。如果你有 NVIDIA GPU，请右键单击桌面，然后单击菜单中的 `Nvidia 控制面板` 。你可以在那里为应用程序设置固定的 FPS 限制（请使用搜索引擎了解如何操作）。
+
+
+## 检查 VTS "电源模式" 和渲染 GPU
+
+当在笔记本电脑上运行 VTS 时，这一点可能尤其重要。电源设置可能不适用于非笔记本电脑 GPU。
+
+打开 `Nvidia 控制面板`, 转至 `管理3D设置`, 点击 `程序设置` 并选择 `VTube Studio.exe`。然后选择 `最佳性能`.
+
+另外，检查 `OpenGL rendering GPU` 设置。你可以选择运行 VTube Studio 的 GPU。某些笔记本电脑具有集成 GPU 和独立 GPU，你可能需要确保 VTS 在独立 GPU 上运行。
+
+[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/nvidia_control_panel_1.png]]
 
 ## 关闭“GPU硬件加速”
 

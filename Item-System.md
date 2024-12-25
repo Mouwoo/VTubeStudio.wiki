@@ -2,6 +2,8 @@
 
 有关VTube Studio中的 **Live2D挂件**, 请查看 [这一页](https://github.com/Mouwoo/VTubeStudio/wiki/Live2D-Items)。
 
+有关VTS的 **在Live2D模型图层间** 固定挂件的信息， 请查看有关 "[层间挂件固定](https://github.com/Mouwoo/VTubeStudio/wiki/Between-Layer-Item-Pinning)" 的页面。
+
 ## 加载挂件到场景中
 
 你可以将自己的挂件直接导入到场景中，甚至将它们附加到你的Live2D模型上。

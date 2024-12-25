@@ -25,6 +25,7 @@ _如果想将你的插件加入该列表，请在[Discord](https://discord.gg/VT
 * **[VTS P.O.G](https://eruben.itch.io/vts-pog/)**
   * 由 Eruben 开发
   * 轻松将聊天/bit/订阅触发的 TTS 消息添加到你的 Twitch 流中，并让你的模型（例如吉祥物模型）读取它们。 
+
 * **[Audiomimi](https://ko-fi.com/s/25d2b6bafa)**
   * 由 Artemiz 和 Mokunine 开发
   * Audiomimi 是一个允许你使用基于 VTS 参数移动的音效的 VTube Studio 插件。
@@ -75,7 +76,10 @@ _如果想将你的插件加入该列表，请在[Discord](https://discord.gg/VT
   * VTS-Chameleon 是 VTube Studio 的着色器插件。随意改变颜色和表情！
 * **[Nyarupad VTS](https://maruseu.itch.io/nyarupad-vts)**
   * 由 Maruseu (@nyaruseu) 开发
-  * VTube Studio 的简单轻量级游戏手柄插件！通过添加自定义输入参数将游戏手柄直接安装到您的 Live2D 模型上。
+  * VTube Studio 的简单轻量级游戏手柄插件！通过添加自定义输入参数将游戏手柄直接安装到你的 Live2D 模型上。
+* **[VTS Image Gacha](https://no-name-paladin.itch.io/vtube-studio-image-gacha)**
+  * 由 No_Name_Paladin (@No_Name_Paladin) 开发
+  * 一个简单的插件，可让 Twitch 聊天使用 Twitch 兑换随机将图像固定到 VTS 中的模型
 
 ## 如何使用插件？
 
