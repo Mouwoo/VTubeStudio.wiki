@@ -72,6 +72,7 @@ VTS 手册
 
 ### [[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 杂项
 - [隐私政策、许可与更多条款](https://github.com/Mouwoo/VTubeStudio/wiki/Privacy-Policy,-Licensing-and-Further-Terms)
+- [漏洞赏金](https://github.com/Mouwoo/VTubeStudio/wiki/Bug-Bounty-Program)
 
 <br/>
 

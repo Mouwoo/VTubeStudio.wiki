@@ -19,9 +19,6 @@ _如果想将你的插件加入该列表，请在[Discord](https://discord.gg/VT
 
 若想获取如何使用这些插件的信息，请在插件对应网站上查阅。**请注意：这些插件为非官方插件且并非由Denchisoft开发。请只使用你信任的插件！！**
 
-* **[Cheers Bot](https://cheers.hawk.bar/)**
-  * 由HawkBar开发
-  * 根据Twitch直播事件（如捐赠）触发快捷键、模型变化等功能。
 * **[VTS P.O.G](https://eruben.itch.io/vts-pog/)**
   * 由 Eruben 开发
   * 轻松将聊天/bit/订阅触发的 TTS 消息添加到你的 Twitch 流中，并让你的模型（例如吉祥物模型）读取它们。 
@@ -46,7 +43,7 @@ _如果想将你的插件加入该列表，请在[Discord](https://discord.gg/VT
 * **[VTChaos](https://github.com/Raelice/VTchaos)**
   * 由Raelice开发
   * 当有人在聊天框中使用指定命令时向VTube Studio发送指令的一个YouTube聊天机器人。
-* **[VTube Studio Stream Deck Plugin](https://apps.elgato.com/search?s=vtube) (download via official Stream Deck app store)**
+* **[VTube Studio Stream Deck Plugin](https://marketplace.elgato.com/product/vtube-studio-0ba9f87f-d5ec-44ca-98ac-6b95e6e477d3) (download via official Stream Deck app store)**
   * 由Cazzar开发
   * 直接通过Stream Deck使用所有VTube Studio功能，包括触发快捷键与切换模型。
 * **[TP_VTS - Touch Portal Integration for VTube Studio](https://wiccy.itch.io/tp-vts)**

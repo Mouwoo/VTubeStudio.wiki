@@ -63,7 +63,6 @@ VTube Studio 有两个版本: 智能手机应用程序（Android 或 iOS）和St
 
 **原中文翻译版本：**  <br>
 https://github.com/Elegetic/VTubeStudio/wiki
-**注注：因译者私事，至2024年年底本文档可能更新不及时，敬请谅解。
 
 [[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/screenshots/screenshots_all.png|alt="Screenshots"]]](https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/screenshots/screenshots_all.png)
 
