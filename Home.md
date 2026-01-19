@@ -2,6 +2,8 @@
 
 [[[https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/screenshots/screenshots_all.png|alt="Screenshots"]]](https://raw.githubusercontent.com/wiki/Mouwoo/VTubeStudio/screenshots/screenshots_all.png)
 
+>译注：因github网站在部分地区访问困难，因此我把中文版vts手册搬到了独立服务器上，访问 http://vts-wiki.mouwoo.xyz/ 就能打开了，接下来的手册更新都会同步在MkDocs上，该githubwiki暂停更新。
+
 ## 欢迎使用 VTube Studio 手册!!
 
 VTube Studio (或称VTS)是一款可使用你的手机或网络摄像头进行面部捕捉，并相应地对 [Live2D Cubism 模型](https://www.live2d.com/zh-CHS/) 进行动画处理的软件。模型将直接显示在你的手机上，或通过本地网络将面部追踪数据从手机传输到你的PC上。
